@@ -1,0 +1,23 @@
+Privat planinitiativ til detaljeregulering avvist av administrasjonene, ev. etter politisk 
+vurdering. Se forskrift om behandling av private forslag til detaljregulering
+
+...Kommunen må fatte `vedtak om å fremme eller ikke fremme` et privat forslag om detaljregulering innen denne fristen. https://lovdata.no/forskrift/2017-12-08-1950/%C2%A77
+
+...Når forslaget til reguleringsplan er mottatt av kommunen, skal kommunen snarest, og senest innen tolv uker eller en annen frist som er avtalt med forslagsstiller, `avgjøre om forslaget skal fremmes` ved å sendes på høring og legges ut til offentlig ettersyn og behandles etter reglene i §§ 12-9 og 12-10
+...
+Er forslaget i samsvar med kommuneplanens arealdel eller områderegulering, kan `avslaget` kreves forelagt kommunestyret.
+https://lovdata.no/lov/2008-06-27-71/§12-11
+
+Det er foreslått å bruke `Ikke fremmet` på førstegangsbehandling og `Ikke vedtatt` på sluttbehandling
+
+![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/PlanforslagAvvist.png)
+
+Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
+
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/PlanforslagAvvist/payload.json)
+
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/PlanforslagAvvist/Attachments)
+
+Returmeldingstype: no.ks.fiks.plan.v2.oppdatering.mottatt

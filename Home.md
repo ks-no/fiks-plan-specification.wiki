@@ -1,3 +1,10 @@
-# Dokumentasjon for Fiks-Plan
+# Dokumentasjon for Fiks-Plan V2
 
-Dette er hentet fra wiki som var opprettet på gi-plan github prosjektet og er flyttet hit da vi ønsker å ha alt på ett sted
+*Under arbeid. Her kommer mer informasjon om denne versjonen av protokollen...*
+
+Mye av dette er hentet fra wiki som var opprettet på gi-plan github prosjektet, som skal fases ut, og er flyttet hit da vi ønsker å ha alt på ett sted.
+
+### [Meldingstyper](V2/Meldingstyper.md) 
+
+### [Meldingsprotokoller](V2/FIKS-IO-meldingsprotokoller-for-plan.md)
+

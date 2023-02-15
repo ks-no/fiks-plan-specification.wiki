@@ -1,0 +1,20 @@
+![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/RegistrerDispensasjonPlan.png)
+
+Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer`
+
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer.schema.json)
+
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/RegistrerDispensasjonFraPlan/payload.json)
+
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/RegistrerDispensasjonFraPlan/Attachments)
+
+Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.resultat` hvor dispensasjonsid leveres tilbake for å ha mulighet for å oppdatere denne senere i [Oppdater dispensasjon](Oppdater-dispensasjon)
+
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.resultat.schema.json)
+
+Tilbakemelding kan også være:
+
+- `no.ks.fiks.kvittering.ugyldigforespørsel.v1` ved feil på struktur i forespørsel fra klient
+- `no.ks.fiks.kvittering.serverfeil.v1` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
+
+Relaterte brukerhistorier:
