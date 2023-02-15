@@ -5,7 +5,7 @@ Forslagsstiller er selv ansvarlig for å kunngjøre planoppstart og varsle de so
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/KunngjoeringOgVarslingAvPlanoppstart/payload.json)
 

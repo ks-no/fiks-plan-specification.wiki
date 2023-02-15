@@ -5,7 +5,7 @@ Planstatus for Vedtatt opphevelse er `Utgått/erstattet - 5`
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`
 
-* [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.schema.json)
+* [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.schema.json)
 * [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/UtgaattErstattet/payload.json)
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`

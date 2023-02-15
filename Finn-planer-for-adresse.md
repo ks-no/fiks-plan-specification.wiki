@@ -2,13 +2,13 @@
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/FinnPlanerForAdresse/payload.json)
 
 Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.resultat`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.innsyn.planerforadresse.resultat.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.innsyn.planerforadresse.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanerForAdresse.json)
 

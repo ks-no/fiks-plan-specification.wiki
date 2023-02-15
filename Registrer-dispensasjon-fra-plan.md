@@ -2,7 +2,7 @@
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/RegistrerDispensasjonFraPlan/payload.json)
 
@@ -10,7 +10,7 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.registrer`
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.resultat` hvor dispensasjonsid leveres tilbake for å ha mulighet for å oppdatere denne senere i [Oppdater dispensasjon](Oppdater-dispensasjon)
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.resultat.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.dispensasjonplan.resultat.schema.json)
 
 Tilbakemelding kan også være:
 

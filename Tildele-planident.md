@@ -3,13 +3,13 @@
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`
 
-[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json)
+[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/TildelePlanident/payload.json)
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat`
 
-[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/V2/Schema/no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat.schema.json)
+[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleNyPlanident.json)
 
