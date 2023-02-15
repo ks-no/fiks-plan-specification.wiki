@@ -10,4 +10,4 @@ Meldingstype: `no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer.v2.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/RegistrerMidlertidigForbudMotTiltak/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/RegistrerMidlertidigForbudMotTiltak/payload.json)

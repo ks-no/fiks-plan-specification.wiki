@@ -6,9 +6,9 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/OppdaterDispensasjon/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/OppdaterDispensasjon/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/OppdaterDispensasjon/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/OppdaterDispensasjon/Attachments)
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`
 

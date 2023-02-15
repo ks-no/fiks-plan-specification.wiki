@@ -6,9 +6,9 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/RegistrerPlanavgrensing/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/RegistrerPlanavgrensing/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/RegistrerPlanavgrensing/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/RegistrerPlanavgrensing/Attachments)
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`
 

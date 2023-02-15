@@ -8,11 +8,11 @@ Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/SjekkMidlertidigForbud/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/SjekkMidlertidigForbud/payload.json)
 
 Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.resultat`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.resultat.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatMidlertidigForbud.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Requests/Responses/Planregister/sampleResultatMidlertidigForbud.json)
 

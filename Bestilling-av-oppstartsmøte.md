@@ -9,9 +9,9 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/BestillingAvOppstartsm%C3%B8te/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/BestillingAvOppstartsm%C3%B8te/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/BestillingAvOppstartsm%C3%B8te/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/BestillingAvOppstartsm%C3%B8te/Attachments)
 
 Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`
 

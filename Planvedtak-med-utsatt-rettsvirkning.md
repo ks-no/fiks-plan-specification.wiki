@@ -8,8 +8,8 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/PlanvedtakMedUtsattRettsvirkning/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/PlanvedtakMedUtsattRettsvirkning/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/PlanvedtakMedUtsattRettsvirkning/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/PlanvedtakMedUtsattRettsvirkning/Attachments)
 
 Returmeldingstype: `no.ks.fiks.plan.v2.oppdatering.mottatt`

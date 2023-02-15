@@ -3,10 +3,10 @@
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerforomraade.finn`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforomraade.finn.schema.json)
-* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/FinnPlanerForOmraade/payload.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/FinnPlanerForOmraade/payload.json)
 
 Forventet resultat: `no.ks.fiks.plan.v2.innsyn.planerforomraade.resultat`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforomraade.resultat.schema.json)
 
-* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlaner.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Requests/Responses/Planregister/sampleResultatPlaner.json)
