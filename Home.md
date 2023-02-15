@@ -4,7 +4,7 @@
 
 Mye av dette er hentet fra wiki som var opprettet på gi-plan github prosjektet, som skal fases ut, og er flyttet hit da vi ønsker å ha alt på ett sted.
 
-### [Meldingstyper](V2/Meldingstyper.md) 
+### [Meldingstyper](V2/Meldingstyper) 
 
-### [Meldingsprotokoller](V2/FIKS-IO-meldingsprotokoller-for-plan.md)
+### [Meldingsprotokoller](V2/FIKS-IO-meldingsprotokoller-for-plan)
 
