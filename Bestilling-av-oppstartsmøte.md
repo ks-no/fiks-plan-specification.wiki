@@ -7,7 +7,7 @@ Ref til pbl § 12-8 og forskrift om behandling av private planforslag.
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/BestillingAvOppstartsm%C3%B8te/payload.json)
 

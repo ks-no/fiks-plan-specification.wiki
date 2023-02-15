@@ -8,6 +8,6 @@ Nasjonal sjekkliste for byggesak 3.33 Må det nedlegges midlertidig forbud mot t
 
 Meldingstype: `no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer`
 
-[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer.v2.schema.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer.v2.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/RegistrerMidlertidigForbudMotTiltak/payload.json)

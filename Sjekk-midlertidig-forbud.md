@@ -6,13 +6,13 @@ Relatert til nasjonal sjekkliste for byggesak [1.87 - Er eiendommen omfattet av 
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk`
 
-[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.schema.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/SjekkMidlertidigForbud/payload.json)
 
 Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.resultat`
 
-[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.resultat.schema.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.resultat.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatMidlertidigForbud.json)
 

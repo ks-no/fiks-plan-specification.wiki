@@ -2,7 +2,7 @@
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planfil.hent`
 
-* [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.innsyn.planfil.hent.schema.json)
+* [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planfil.hent.schema.json)
 * [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/HentPlanfil/payload.json)
 
 Forventet resultat: 

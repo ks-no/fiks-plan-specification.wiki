@@ -3,7 +3,7 @@ Kandidat for å lettere tilgjengeliggjøre informasjonen som blir sendt på hør
 ![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/KunngjøringAvOffentligEttersyn.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
-- [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/schema/v2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+- [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 - [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/KunngjoeringAvOffentligEttersyn/payload.json)
 - [Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/KunngjoeringAvOffentligEttersyn/Attachments)
 
