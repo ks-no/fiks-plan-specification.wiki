@@ -12,4 +12,4 @@ Forventet resultat: `no.ks.fiks.plan.v2.innsyn.planbehandlinger.resultat`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planbehandlinger.resultat.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Requests/Responses/Planregister/sampleResultatPlanbehandling.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanbehandling.json)

@@ -8,4 +8,4 @@ Meldingstype: `no.ks.fiks.plan.v2.innsyn.relaterteplaner.hent`
 Forventet resultat: `no.ks.fiks.plan.v2.innsyn.relaterteplaner.resultat`
 
 * [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.relaterteplaner.resultat.schema.json)
-* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Requests/Responses/Planregister/sampleRelatertPlan.json)
+* [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleRelatertPlan.json)
