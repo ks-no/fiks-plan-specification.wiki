@@ -6,9 +6,9 @@ Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/FinnPlanerForAdresse/payload.json)
 
-Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.resultat`
+Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.resultat`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforadresse.resultat.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanerForAdresse.json)
 
