@@ -13,7 +13,7 @@ Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat`
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleNyPlanident.json)
 
-Validering: Det kan bare tildeles en planident pr saksnummer - `no.ks.fiks.plan.oppdatering.valideringsfeil.v2`
+Validering: Det kan bare tildeles en planident pr saksnummer og man sender da en ugyldigforespørsel med informasjon om dette i feilmeldingen - `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel`
 
 Eksempel: https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleNyPlanident.json
 
