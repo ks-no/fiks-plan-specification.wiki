@@ -21,7 +21,7 @@ Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
 **erSvarPaa**: Hvilken melding(er) er denne meldingen et svar på.
 
 
-![meldingstyper](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/meldingstyper/meldingstyper.png)
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Schema/V2/meldingstyper/meldingstyper.svg)
 
 
 ## Skjema og meldingstyper
