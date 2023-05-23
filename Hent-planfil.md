@@ -6,5 +6,7 @@ Meldingstype: `no.ks.fiks.plan.v2.innsyn.planfil.hent`
 * [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/HentPlanfil/payload.json)
 
 Forventet resultat: 
+- `no.ks.fiks.plan.v2.innsyn.planfil.hent.resultat`
+
 
 * Med payload binærfil

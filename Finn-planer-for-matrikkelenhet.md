@@ -2,13 +2,13 @@
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/FinnPlanerForMatrikkelenhet/payload.json)
 
-Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn.resultat`
+Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn.resultat.schema.json)
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanerForMatrikkelenhet.json)
 

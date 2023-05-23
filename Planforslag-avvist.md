@@ -20,4 +20,6 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/PlanforslagAvvist/Attachments)
 
-Returmeldingstype: no.ks.fiks.plan.v2.oppdatering.mottatt
+Returmeldingstype: 
+- `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
+- `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`

@@ -36,5 +36,5 @@ Fra eByggesak:
 - [Oppdater dispensasjon](Oppdater-dispensasjon) `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`
 
 Andre:
-- [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.plan.oppdatering.registrermidlertidigforbudmottiltak.v2`
+- [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak) `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer`
 

@@ -8,7 +8,9 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/HoeringsfristUtgaatt/payload.json)
 
-Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`
+Forventet resultat: 
+- `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
+- `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`
 
 Tilbakemelding kan også være:
 

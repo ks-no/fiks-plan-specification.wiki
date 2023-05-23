@@ -10,7 +10,9 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`
 
 [Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/OppdaterDispensasjon/Attachments)
 
-Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.mottatt`
+Forventet resultat: 
+- `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.mottatt`
+- `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.kvittering`
 
 Tilbakemelding kan også være:
 

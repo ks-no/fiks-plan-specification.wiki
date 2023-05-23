@@ -7,9 +7,11 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/TildelePlanident/payload.json)
 
-Forventet resultat: `no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat`
+Forventet resultat: 
+- `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.mottatt`
+- `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat`
 
-[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.meldingomplanident.resultat.schema.json)
+[Jsonschema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleNyPlanident.json)
 

@@ -10,7 +10,9 @@ Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk`
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/SjekkMidlertidigForbud/payload.json)
 
-Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.resultat`
+Returmeldingstype: 
+- `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.mottatt`
+- `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.resultat`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.resultat.schema.json)
 
