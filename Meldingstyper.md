@@ -30,13 +30,14 @@ Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
 Disse skjemaene inneholder felles datatyper brukt i flere skjema for meldingstyper. 
 De er da refert til i skjema. 
 
-- `no.ks.fiks.plan.v2.felles.arealplan.schema.json`
-- `no.ks.fiks.plan.v2.felles.dispensasjon.schema.json`
-- `no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json`
-- `no.ks.fiks.plan.v2.felles.planbehandling.schema.json`
-- `no.ks.fiks.plan.v2.felles.plandokument.schema.json`
-- `no.ks.fiks.plan.v2.felles.posisjon.schema.json`
-- `no.ks.fiks.plan.v2.felles.saksnummer.schema.json`
+- [`no.ks.fiks.plan.v2.felles.arealplan.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.arealplan.schema.json)
+- [`no.ks.fiks.plan.v2.felles.dispensasjon.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.dispensasjon.schema.json)
+- [`no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json)
+- [`no.ks.fiks.plan.v2.felles.planbehandling.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.planbehandling.schema.json)
+- [`no.ks.fiks.plan.v2.felles.plandokument.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.plandokument.schema.json)
+- [`no.ks.fiks.plan.v2.felles.posisjon.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.posisjon.schema.json)
+- [`no.ks.fiks.plan.v2.felles.saksnummer.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.saksnummer.schema.json)
+- [`no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json)
 
 ### Innsynsmeldinger
 
