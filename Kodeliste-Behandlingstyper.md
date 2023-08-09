@@ -3,7 +3,10 @@
 Kodelisten for dispensasjonsjonstyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.behandlingstyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.behandlingstyper/no.ks.fiks.plan.v2.kodelister.behandlingstyper.json)
 som følger med i nuget-pakken for denne protokollen.
 
-#### Kodeliste med utvidet beskrivelse
+#### Kilde
+Denne kodelisten er basert på [denne](https://sosi.arkitektum.no/Objekttype/Index/EAID_66C35E1D_5E4C_4dcb_A878_C42E078BC036) kilden.
+
+### Kodeliste med utvidet beskrivelse
 
 | Kode | Beskrivelse                                       | Utvidet beskrivelse                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |------|---------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -30,7 +33,7 @@ som følger med i nuget-pakken for denne protokollen.
 | 22   | Ikke fremmet                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 | 23   | Ikke vedtatt                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 
-#### Generert diagram
+### Generert diagram
 
 Generert oversikt over innholdet i kodelisten:
 
