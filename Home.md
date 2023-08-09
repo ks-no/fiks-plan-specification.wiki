@@ -8,3 +8,5 @@ Mye av dette er hentet fra wiki som var opprettet på gi-plan github prosjektet,
 
 ### [Meldingsprotokoller](FIKS-IO-meldingsprotokoller-for-plan)
 
+### [Kodelister](FIKS-IO-meldingsprotokoller-for-plan)
+
