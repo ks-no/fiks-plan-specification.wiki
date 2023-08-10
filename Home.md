@@ -12,7 +12,6 @@ Grensesnittet er under utvikling og skal etter planen støtte brukerbehov hos en
 
 ## Teknisk dokumentasjon
 
-
 ### [Meldingstyper og skjema](Meldingstyper) 
 
 ### [Meldingsprotokoller](FIKS-IO-meldingsprotokoller-for-plan)
