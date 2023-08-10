@@ -2,7 +2,16 @@
 
 *Under arbeid. Her kommer mer informasjon om denne versjonen av protokollen...*
 
-Mye av dette er hentet fra wiki som var opprettet på gi-plan github prosjektet, som skal fases ut, og er flyttet hit da vi ønsker å ha alt på ett sted.
+Fiks Plan er en modernisering av GI Plan 1.1 og det nye grensesnittet som skal benyttes når kommunen skal sette opp kommunikasjonen med kommunens planregister og mellom et fagsystem og planregister.
+
+Fiks Plan støtter meldinger for både oppdatering av det kommunale planregisteret og spørring mot planregisteret, både fra interne fagsystem, men også eksterne som ønsker innsyn i planregisteret.
+
+Grensesnittet er sentralt i forhold til å støtte opp under kravene i den nasjonale produktspesifikasjonen for plan- og byggesak. Grensesnittet tilrettelegger for at kommunene kan benytte ulike leverandører når det gjelder de tradisjonelle sak/arkivleverandørene, fagsystem som eByggeSak/ePlanSak og kommunalt planregister.
+
+Grensesnittet er under utvikling og skal etter planen støtte brukerbehov hos en rekke ulike aktører/roller, eksempelvis høringsinstans/høringspart i pågående planprosesser, ulike innsynsbrukere (ansvarlig søker, eiendomsmegler, hjemmelshaver og søker uten ansvarsrett), innsynstilrettelegger, plankonsulent, politiker, saksbehandler i kommunene og SSB og sikkerhetsbehov (IKT-ansvarlig).
+
+## Teknisk dokumentasjon
+
 
 ### [Meldingstyper og skjema](Meldingstyper) 
 
