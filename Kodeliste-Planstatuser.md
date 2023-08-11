@@ -9,7 +9,7 @@ som følger med i nuget-pakken for denne protokollen.
 
 #### Kilde
 
-https://sosi.geonorge.no/standarder/Plan/5.0/#_applicationschema_plan_5_0
+https://sosi.geonorge.no/standarder/Plan/5.0/#planstatus
 
 ### Kodeliste med utvidet beskrivelse
 
