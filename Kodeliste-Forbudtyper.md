@@ -2,6 +2,8 @@
 
 _Kodelisten er under arbeid_
 
+PR: https://github.com/ks-no/fiks-plan-specification/pull/60
+
 Kodelisten for forbudtyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.forbudtyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.forbudtyper/no.ks.fiks.plan.v2.kodelister.forbudtyper.json)
 som følger med i nuget-pakken for denne protokollen.
 

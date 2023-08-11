@@ -1,6 +1,8 @@
 # Kodeliste for dokumenttyper
 _Kodelisten er under arbeid_
 
+PR: https://github.com/ks-no/fiks-plan-specification/pull/59
+
 Kodelisten for dokumenttyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.dokumenttyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.dokumenttyper/no.ks.fiks.plan.v2.kodelister.dokumenttyper.json)
 som følger med i nuget-pakken for denne protokollen.
 
