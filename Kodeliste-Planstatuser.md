@@ -9,7 +9,7 @@ som følger med i nuget-pakken for denne protokollen.
 
 #### Kilde
 
-https://sosi.arkitektum.no/Objekttype/Index/EAID_CB7058EA_5454_4963_867E_225DBB5C014B
+https://sosi.geonorge.no/standarder/Plan/5.0/#_applicationschema_plan_5_0
 
 ### Kodeliste med utvidet beskrivelse
 
