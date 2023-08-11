@@ -16,4 +16,4 @@ https://sosi.arkitektum.no/Objekttype/Index/EAID_2FE9A130_70C6_463c_82AB_7CD3636
 | 1         | midlertidigForbudMotTiltak         | midlertidig forbud mot tiltak (Pbl. &#167; 13-1 første ledd)                             |
 | 2         | midlertidigForbudNødvendigSamtykke | midlertidig forbud, der kommunen kan gi nødvendig samtykke (Pbl &#167; 13-1 tredje ledd) |
 | 3         | statligByggeDeleforbud             | statlig bygge- og deleforbud (Pbl. &#167; 13-4)                                          |
-| 4         | byggeDeleforbud                    | bygge- og deleforbud (Pbl. 1985)                                                                        |
+| 4         | byggeDeleforbud                    | bygge- og deleforbud (Pbl. 1985)                                                         |
