@@ -4,7 +4,7 @@ _Kodelisten er under arbeid_
 
 PR: https://github.com/ks-no/fiks-plan-specification/pull/62
 
-Kodelisten for planforhold er definert i json filen [`no.ks.fiks.plan.v2.kodelister.planforhold.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.planforhold.lovreferanser/no.ks.fiks.plan.v2.kodelister.planforhold.json)
+Kodelisten for planforhold er definert i json filen [`no.ks.fiks.plan.v2.kodelister.planforhold.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.planforhold/no.ks.fiks.plan.v2.kodelister.planforhold.json)
 som følger med i nuget-pakken for denne protokollen.
 
 #### Kilde
