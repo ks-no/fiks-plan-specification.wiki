@@ -1,6 +1,8 @@
+# Registrer planavgrensning
 Planinitiativ registeres med [planområde for planlegging igangsatt](https://dibk.atlassian.net/wiki/spaces/FP/pages/2056060932/Datamodell+for+Planomr+de+for+planlegging+igangsatt)(kalt også planomriss, planavgrensning, varslingsgrense, mm) i planregister
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/RegistrerPlanavgrensning.png)
+
+![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/RegistrerPlanavgrensning.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer`
 
