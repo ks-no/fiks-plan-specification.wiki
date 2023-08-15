@@ -1,6 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/FinnDispensasjoner.png)
+# Brukstilfelle - Finn dispensasjoner
 
-Finn dispensasjoner
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnDispensasjoner.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn`
 

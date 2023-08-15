@@ -1,4 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/FinnPlandokumenter.png)
+# Brukstilfelle - finn plandokumenter
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnPlandokumenter.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.plandokumenter.finn`
 

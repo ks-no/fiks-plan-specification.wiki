@@ -1,14 +1,20 @@
-Kommunen har besluttet å sende planen på høring og offentlig ettersyn. Kommunen overtar ansvaret for å gjennomføre planprosessen.
+# Brukstilfelle - Bestilling av oppstartsmøte
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/BesluttetOffentligEttersyn.png)
+### Innsending av planinitiativ
+
+Hvis ikke kommunen selv er forslagsstiller, sender forslagsstiller inn et planinitiativ som beskriver hva de ønsker å gjøre med et planområde. Innsending av planinitiativet starter opp den formelle planprosessen hos kommunen.
+
+Ref til pbl § 12-8 og forskrift om behandling av private planforslag.
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/BestillingAvOppstartsm%C3%B8te.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
-[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json) 
+[Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/BesluttetOffentligEttersyn/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/BestillingAvOppstartsm%C3%B8te/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/BesluttetOffentligEttersyn/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/BestillingAvOppstartsm%C3%B8te/Attachments)
 
 Forventet resultat: 
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
@@ -27,4 +33,3 @@ Relaterte brukerhistorier:
 - (100) "Jeg ønsker en PlanDialog med definerte planfaser og milepæler. Faser og milepæler hentes via tjenestegrensesnittet GI Saksfaser. Alle dokumenter som tilhører saksfasen vises i brukergrensesnittet Saksfase for høring og ev klage merkes og dokumenter knyttet til dette vises for innbygger"
 - (101) Dokumenter i planregistret versjoneres og knyttes til en milepæl slik at jeg slipper å gjøre manuell tilpasning av versjoner som skal vises 
 - (132) Jeg ønsker å se og få tilgang til de dokumenter som tilhører en aktuell milepæl/kunngjøring/høring 
-

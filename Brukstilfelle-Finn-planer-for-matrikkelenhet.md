@@ -1,4 +1,6 @@
-![Finn planer for matrikkelenhet](https://github.com/ks-no/gi-plan/blob/d0e1c5b94c9ff7e7ae6fbb0ef2922d4f7d8106e0/Schema/FinnPlanerForMatrikkelenhet.png)
+# Brukstilfelle - Finn planer for matrikkelenhet
+
+![Finn planer for matrikkelenhet](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnPlanerForMatrikkelenhet.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn`
 

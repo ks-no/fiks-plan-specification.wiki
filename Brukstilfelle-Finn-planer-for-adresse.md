@@ -1,4 +1,6 @@
-![Finn planer for adresse](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/FinnPlanerForAdresse.png?raw=true)
+# Brukstilfelle - Finn planer for adresse
+
+![Finn planer for adresse](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnPlanerForAdresse.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn`
 

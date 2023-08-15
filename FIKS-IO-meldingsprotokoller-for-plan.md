@@ -1,3 +1,5 @@
+## Brukerhistorier for meldingstyper
+
 ### Meldingsprotokoll som planregister må støtte mottak av for innsyn `no.ks.fiks.plan.v2.innsyn`
 
 - [Finn planer for matrikkelenhet](Finn-planer-for-matrikkelenhet)
