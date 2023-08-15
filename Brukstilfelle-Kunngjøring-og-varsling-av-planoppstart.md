@@ -1,19 +1,25 @@
-Kommunen har besluttet at planprosessen å starte opp. 
+# Brukstilfelle - Kunngjøring og varsling av planoppstart
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/PlanforslagTattTilBehandling.png)
- 
+Forslagsstiller er selv ansvarlig for å kunngjøre planoppstart og varsle de som skal varsles om at planarbeidet setter i gang. I samråd med kommunen lager forslagsstiller oversikt over hvilke berørte naboer, vel, myndigheter og interesseorganisasjoner som skal varsles. Krav til kunngjøring og varsling om oppstart står i § 5 i forskrift om behandling av private planforslag. 
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/Kunngj%C3%B8ringOgVarslingAvPlanoppstart.png)
+
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/PlanforslagTattTilBehandling/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/KunngjoeringOgVarslingAvPlanoppstart/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/PlanforslagTattTilBehandling/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/KunngjoeringOgVarslingAvPlanoppstart/Attachments)
 
-Returmeldingstype: 
+Forventet resultat:
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`
 
+Tilbakemelding kan også være:
+
+- `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
+- `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
 Relaterte brukerhistorier:
 - (44) Jeg ønsker i minst mulig grad å manuelt håndtere, lete etter, laste ned  dokument for å kunne vise dem i planregisteret. 

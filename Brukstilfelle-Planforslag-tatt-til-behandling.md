@@ -1,27 +1,21 @@
-Kommunen har mottat innsigelse fra innsigelsesmyndighet. 
+# Brukstilfelle - Planforslag tatt til behandling
 
-[Retningslinjer for innsigelse i plansaker](https://www.regjeringen.no/no/dokumenter/retningslinjer-for-innsigelse-i-plansaker-etter-plan--og-bygningsloven/id751295/)
+Kommunen har besluttet at planprosessen å starte opp. 
 
-[Innsigelse i reguleringsplanveileder](https://www.regjeringen.no/no/dokumenter/reguleringsplanveileder/id2609532/?ch=6#id0140)
-
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/MottattInnsigelse.png)
-
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/PlanforslagTattTilBehandling.png)
+ 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 
-[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/MottattInnsigelse/payload.json)
+[Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/PlanforslagTattTilBehandling/payload.json)
 
-[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/MottattInnsigelse/Attachments)
+[Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/PlanforslagTattTilBehandling/Attachments)
 
-Forventet resultat: 
+Returmeldingstype: 
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`
 
-Tilbakemelding kan også være:
-
-- `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
-- `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
 Relaterte brukerhistorier:
 - (44) Jeg ønsker i minst mulig grad å manuelt håndtere, lete etter, laste ned  dokument for å kunne vise dem i planregisteret. 
@@ -31,4 +25,3 @@ Relaterte brukerhistorier:
 - (100) "Jeg ønsker en PlanDialog med definerte planfaser og milepæler. Faser og milepæler hentes via tjenestegrensesnittet GI Saksfaser. Alle dokumenter som tilhører saksfasen vises i brukergrensesnittet Saksfase for høring og ev klage merkes og dokumenter knyttet til dette vises for innbygger"
 - (101) Dokumenter i planregistret versjoneres og knyttes til en milepæl slik at jeg slipper å gjøre manuell tilpasning av versjoner som skal vises 
 - (132) Jeg ønsker å se og få tilgang til de dokumenter som tilhører en aktuell milepæl/kunngjøring/høring 
-

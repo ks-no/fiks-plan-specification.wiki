@@ -1,6 +1,8 @@
+# Brukstilfelle - Planlegging igangsatt
+
 Kommunen har besluttet at planprosessen starter opp. 
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/PlanleggingIgangsatt.png)
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/PlanleggingIgangsatt.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 

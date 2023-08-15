@@ -1,6 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/HentArealplan.png)
+# Brukstilfelle - Hent arealplan
 
-Hent arealplan
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/HentArealplan.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.arealplan.hent`
 

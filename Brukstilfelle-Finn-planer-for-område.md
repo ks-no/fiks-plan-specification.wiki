@@ -1,4 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/FinnPlanerForOmråde.png)
+# Brukstilfelle - Finn planer for område
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnPlanerForOmr%C3%A5de.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.omraade`
 

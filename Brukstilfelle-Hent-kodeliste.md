@@ -1,4 +1,7 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/HentKodeliste.png)
+# Brukstilfelle - Hent kodeliste
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/HentKodeliste.png)
+
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.kodeliste.hent`
 

@@ -1,6 +1,8 @@
+# Brukstilfelle - Oppdater dispensasjon
+
 Hvis en dispensasjon blir endret eller opphevet gjennom klagebehandling så kan den oppdateres i planregister med denne meldingen.
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/OppdaterDispensasjon.png)
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OppdaterDispensasjon.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`
 

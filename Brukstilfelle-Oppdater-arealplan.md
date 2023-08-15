@@ -1,11 +1,13 @@
+# Brukstilfelle - Oppdater arealplan
+
 Tjenesten kan benyttes for å oppdatere arealplanen. Feks oppdatere planstatus til
-   - [Vedtatt opphevelse](Vedtatt-opphevelse) 
-   - [Trukket planforslag](Trukket-planforslag) 
-   - [Utgått/erstattet](Utgått-Erstattet) 
-   - [Overstyrt](Overstyrt) 
+   - [Vedtatt opphevelse](Brukstilfelle-Vedtatt-opphevelse) 
+   - [Trukket planforslag](Brukstilfelle-Trukket-planforslag) 
+   - [Utgått/erstattet](Brukstilfelle-Utgått-Erstattet) 
+   - [Overstyrt](Brukstilfelle-Overstyrt) 
    - eller andre statuser.  
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/OppdaterArealplan.png)
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OppdaterArealplan.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`
 

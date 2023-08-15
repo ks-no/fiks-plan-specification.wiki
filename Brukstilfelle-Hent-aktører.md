@@ -1,4 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/HentAktører.png)
+# Brukstilfelle - Hent aktører
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/HentAkt%C3%B8rer.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.aktoerer.hent`
 

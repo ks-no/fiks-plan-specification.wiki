@@ -1,4 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/HentPlanområder.png)
+# Brukstilfelle - Hent planområder
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/HentPlanomr%C3%A5der.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.planomraader.hent`
 

@@ -1,3 +1,5 @@
+# Brukstilfelle - Planforslag avvist
+
 Privat planinitiativ til detaljeregulering avvist av administrasjonene, ev. etter politisk 
 vurdering. Se forskrift om behandling av private forslag til detaljregulering
 
@@ -10,7 +12,7 @@ https://lovdata.no/lov/2008-06-27-71/§12-11
 
 Det er foreslått å bruke `Ikke fremmet` på førstegangsbehandling og `Ikke vedtatt` på sluttbehandling
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/PlanforslagAvvist.png)
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/PlanforslagAvvist.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
