@@ -1,4 +1,6 @@
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/OpprettArealplan.png)
+# Brukstilfelle - Tildele planident
+
+![OpprettArealplan](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OpprettArealplan.png)
 
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`

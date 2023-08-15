@@ -1,8 +1,10 @@
-Se også [Registrer midlertidig forbud mot tiltak](Registrer-midlertidig-forbud-mot-tiltak)
+# Brukstilfelle - Sjekk midlertidig forbud
+
+Se også [Registrer midlertidig forbud mot tiltak](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak)
 
 Relatert til nasjonal sjekkliste for byggesak [1.87 - Er eiendommen omfattet av midlertidig bygge- og deleforbud?](https://ftb-checklist.dibk.no/checklist/RS/12025)
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/SjekkMidlertidigForbud.png)
+![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/SjekkMidlertidigForbud.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk`
 

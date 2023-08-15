@@ -1,4 +1,5 @@
-# Registrer planavgrensning
+# Brukstilfelle - Registrer planavgrensning
+
 Planinitiativ registeres med [planområde for planlegging igangsatt](https://dibk.atlassian.net/wiki/spaces/FP/pages/2056060932/Datamodell+for+Planomr+de+for+planlegging+igangsatt)(kalt også planomriss, planavgrensning, varslingsgrense, mm) i planregister
 
 

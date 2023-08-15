@@ -1,6 +1,8 @@
+# Brukstilfelle - Planvedtak
+
 Kommunestyret eller departementet har vedtatt planen med rettsvirkning.
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/Planvedtak.png)
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/Planvedtak.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
