@@ -14,7 +14,7 @@ Grensesnittet er under utvikling og skal etter planen støtte brukerbehov hos en
 
 ### [Meldingstyper og skjema](Meldingstyper) 
 
-### [Meldingsprotokoller](FIKS-IO-meldingsprotokoller-for-plan)
+### [Brukstilfeller for Fiks Plan](Brukstilfeller)
 
-### [Kodelister](FIKS-IO-meldingsprotokoller-for-plan)
+### [Kodelister](Kodelister)
 

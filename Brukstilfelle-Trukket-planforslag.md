@@ -1,7 +1,11 @@
-Tjenesten kan benyttes for å oppdatere arealplanen.
-Planstatus for Vedtatt opphevelse er `Trukket/Uaktuell - 10`
+# Brukstilfelle - Trukket planforslag
 
-![](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/images/modeller/OppdaterArealplan.png)
+Tjenesten kan benyttes for å oppdatere arealplanen.
+
+**Planstatus** for **Vedtatt opphevelse** er koden `10 - Trukket/Uaktuel` fra kodelisten [`no.ks.fiks.plan.v2.kodelister.planstatuser`](https://github.com/ks-no/fiks-plan-specification/tree/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.planstatuser)
+
+
+![OpprettArealplan](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OppdaterArealplan.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`
 
