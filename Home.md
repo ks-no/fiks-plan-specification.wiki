@@ -16,5 +16,7 @@ Grensesnittet er under utvikling og skal etter planen støtte brukerbehov hos en
 
 ### [Brukstilfeller for Fiks Plan](Brukstilfeller)
 
+### [Brukerhistorier for Fiks Plan](Brukerhistorier)
+
 ### [Kodelister](Kodelister)
 
