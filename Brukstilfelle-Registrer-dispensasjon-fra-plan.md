@@ -22,3 +22,5 @@ Tilbakemelding kan også være:
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
 Relaterte brukerhistorier:
+- [(27)](Brukerhistorier.md#nummer-27) Jeg ønsker at planregisteret automatisk blir oppdatert når et dispensasjonsvedtak blir fattet i sakssystemet.  
+- [(86)](Brukerhistorier.md#nummer-86) Jeg ønsker at dispensasjoner (fra plan) løpende oppdateres inn i planregisteret, og at planregisteret holdes oppdatert ved statusendringer på disse dispensasjonene.   

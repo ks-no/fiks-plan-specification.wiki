@@ -14,6 +14,6 @@ Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat`
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanerForMatrikkelenhet.json)
 
-Relaterte brukerhistorier: 
-- Innsynsbruker: Jeg får enkelt opp informasjon om hva eiendommen er regulert til (154)
-- Innsynsbruker: Jeg får enkelt opp informasjon om hvilke reguleringsbestemmelser, med tilhørende dokumenter som gjelder for min eiendom (155)
+Relaterte brukerhistorier:
+- [(154)](Brukerhistorier.md#nummer-154) Innsynsbruker: Jeg får enkelt opp informasjon om hva eiendommen er regulert til
+- [(155)](Brukerhistorier.md#nummer-155) Innsynsbruker: Jeg får enkelt opp informasjon om hvilke reguleringsbestemmelser, med tilhørende dokumenter som gjelder for min eiendom

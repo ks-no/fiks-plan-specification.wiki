@@ -13,3 +13,6 @@ Meldingstype: `no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer`
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.oppdatering.midlertidigforbudmottiltak.registrer.v2.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/RegistrerMidlertidigForbudMotTiltak/payload.json)
+
+Relaterte brukerhistorier:
+- [(116)](Brukerhistorier.md#nummer-116) Tilgang til vektordata for andre kartlag – som planer i prosess, midlertidig forbud mot tiltak (MFT) og midlertidig bygge og anleggsområder (MBA) som kan påvirke/gir føringer for mitt planarbeid. ...

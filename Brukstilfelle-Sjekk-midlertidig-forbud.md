@@ -20,3 +20,5 @@ Returmeldingstype:
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatMidlertidigForbud.json)
 
+Relaterte brukerhistorier:
+- [(116)](Brukerhistorier.md#nummer-116) Tilgang til vektordata for andre kartlag – som planer i prosess, midlertidig forbud mot tiltak (MFT) og midlertidig bygge og anleggsområder (MBA) som kan påvirke/gir føringer for mitt planarbeid. ...

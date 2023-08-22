@@ -25,3 +25,6 @@ Tilbakemelding kan også være:
 
 - `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
+
+Relaterte brukerhistorier:
+- [(8)](Brukerhistorier.md#nummer-8) Jeg får enkelt opprettet unik nasjonal arealplan-ID i planregisteret - på en måte som sikrer at følgende påkrevde egenskaper blir  identiske i planregister og saksystem: ...

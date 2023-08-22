@@ -1,6 +1,8 @@
 # Brukstilfeller for meldingstyper
 
-### Meldingsprotokoll som planregister må støtte mottak av for innsyn
+Følg lenkene til mer forklaring om brukstilfeller og brukerhistorier for hver meldingstyper
+
+### Meldingsprotokoller som planregister må støtte mottak av for innsyn
 
 **Prefix**: `no.ks.fiks.plan.v2.innsyn`
 
@@ -21,7 +23,7 @@
 - [Hent planområder](Brukstilfelle-Hent-planområder)
 - [Sjekk midlertidig forbud](Brukstilfelle-Sjekk-midlertidig-forbud)
 
-### Meldingsprotokoll som planregister må støtte mottak av for oppdatering 
+### Meldingsprotokoller som planregister må støtte mottak av for oppdatering 
 
 **Prefix**: `no.ks.fiks.plan.v2.oppdatering`
 
