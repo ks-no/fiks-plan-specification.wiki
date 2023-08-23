@@ -22,7 +22,6 @@ https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--o
 | ILLUST       | Illustrasjon                     |                     |
 | KART         | Kart                             |                     |
 | VEDTAK       | Vedtak                           |                     |
-| KART         | Kart                             |                     |
 | KONSUTV      | Konsekvensutredning              |                     |
 | KUNNGJ       | Kunngjøring                      |                     |
 | RAPPORT      | Rapport                          |                     |
@@ -33,6 +32,5 @@ https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--o
 | KLAGE        | Klage                            |                     |
 | SAKSFRAMLEGG | Saksframlegg                     | Nytt i v2           |
 | TEGNFKL      | Tegnforklaring                   |                     |
-| SAKSFRAMLEGG | Saksframlegg                     |                     |
 | GEOREFPLAN   | Georeferert plankart             |                     |
 | KORR         | Korrespondanse                   | Nytt i v2           |
