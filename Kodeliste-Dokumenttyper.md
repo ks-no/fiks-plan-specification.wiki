@@ -14,23 +14,23 @@ https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--o
 
 | Kode         | Beskrivelse                      | Utvidet beskrivelse |
 |--------------|----------------------------------|---------------------|
-| PLANBESKR    | Planbeskrivelse                  |                     |
-| PLANKART     | Arealplankart                    |                     |
-| PLANBEST     | Bestemmelser                     |                     |
-| PLANPROG     | Planprogram                      | Nytt i v2           |
-| JURILLUST    | Juridisk bestemmende llustrasjon |                     |
+| GEOREFPLAN   | Georeferert plankart             |                     |
 | ILLUST       | Illustrasjon                     |                     |
+| INNSIGELSE   | Innsigelse                       |                     |
+| JURILLUST    | Juridisk bestemmende llustrasjon |                     |
 | KART         | Kart                             |                     |
-| VEDTAK       | Vedtak                           |                     |
+| KLAGE        | Klage                            |                     |
 | KONSUTV      | Konsekvensutredning              |                     |
+| KORR         | Korrespondanse                   | Nytt i v2           |
 | KUNNGJ       | Kunngjøring                      |                     |
+| PLANBESKR    | Planbeskrivelse                  |                     |
+| PLANBEST     | Bestemmelser                     |                     |
+| PLANKART     | Arealplankart                    |                     |
+| PLANPROG     | Planprogram                      | Nytt i v2           |
 | RAPPORT      | Rapport                          |                     |
 | ROS-ANALYSE  | Ros-Analyse                      | Nytt i v2           |
-| UTREDNING    | Utredning                        | Nytt i v2           |
-| UTTALELSE    | Uttalelse                        | Nytt i v2           |
-| INNSIGELSE   | Innsigelse                       |                     |
-| KLAGE        | Klage                            |                     |
 | SAKSFRAMLEGG | Saksframlegg                     | Nytt i v2           |
 | TEGNFKL      | Tegnforklaring                   |                     |
-| GEOREFPLAN   | Georeferert plankart             |                     |
-| KORR         | Korrespondanse                   | Nytt i v2           |
+| UTREDNING    | Utredning                        | Nytt i v2           |
+| UTTALELSE    | Uttalelse                        | Nytt i v2           |
+| VEDTAK       | Vedtak                           |                     |
