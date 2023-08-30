@@ -1,15 +1,11 @@
-# Kodeliste for forbudtyper
+# Kodeliste for pbltiltakforbudtyper
 
-_Kodelisten er under arbeid_
-
-PR: https://github.com/ks-no/fiks-plan-specification/pull/60
-
-Kodelisten for forbudtyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.forbudtyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.forbudtyper/no.ks.fiks.plan.v2.kodelister.forbudtyper.json)
+Kodelisten for forbudtyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.pbltiltakforbudtyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.forbudtyper/no.ks.fiks.plan.v2.kodelister.forbudtyper.json)
 som følger med i nuget-pakken for denne protokollen.
 
 #### Kilde
 
-https://sosi.arkitektum.no/Objekttype/Index/EAID_2FE9A130_70C6_463c_82AB_7CD363694DF3
+https://sosi.geonorge.no/standarder/Plan/5.0/#pbltiltakforbudtype
 
 ### Kodeliste med utvidet beskrivelse
 

@@ -8,11 +8,11 @@ Her er kodelister som følger protokollen Fiks-Plan V2
 
 ### [Dokumenttyper](Kodeliste-Dokumenttyper)
 
-### [Forbudtyper](Kodeliste-Forbudtyper)
+### [Forbudtyper](Kodeliste-Pbltiltakforbudtyper)
 
 ### [Lovreferanser](Kodeliste-Lovreferanser)
 
-### [Planforhold](Kodeliste-Planforhold)
+### [Planforhold](Kodeliste-PlanforholdTyper)
 
 ### [Planstatuser](Kodeliste-Planstatuser)
 
