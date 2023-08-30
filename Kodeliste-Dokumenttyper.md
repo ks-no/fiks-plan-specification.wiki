@@ -20,7 +20,7 @@ https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--o
 | JURILLUST    | Juridisk bestemmende llustrasjon |                     |
 | KART         | Kart                             |                     |
 | KLAGE        | Klage                            |                     |
-| KONSUTV      | Konsekvensutredning              |                     |
+| KONSUTR      | Konsekvensutredning              |                     |
 | KORR         | Korrespondanse                   | Nytt i v2           |
 | KUNNGJ       | Kunngjøring                      |                     |
 | PLANBESKR    | Planbeskrivelse                  |                     |
