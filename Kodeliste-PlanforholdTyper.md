@@ -1,4 +1,4 @@
-# Kodeliste for planforhold
+# Kodeliste for planforholdtyper
 
 _Kodelisten er under arbeid_
 
