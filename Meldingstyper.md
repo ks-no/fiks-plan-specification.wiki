@@ -99,6 +99,9 @@ De er da refert til i skjema.
 | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`                        | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)             |
 | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`                | tom melding                                                                                                                                                  |
 | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`             | tom melding                                                                                                                                                  |
+| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.schema.json)                |
+| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.mottatt`                   | tom melding                                                                                                                                                  |
+| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.kvittering`                | tom melding                                                                                                                                                  |
 
 ### Feilmeldinger
 
