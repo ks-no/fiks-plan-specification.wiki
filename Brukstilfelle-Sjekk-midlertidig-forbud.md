@@ -6,17 +6,17 @@ Relatert til nasjonal sjekkliste for byggesak [1.87 - Er eiendommen omfattet av 
 
 ![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/SjekkMidlertidigForbud.png)
 
-Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk`
+Meldingstype: `no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn`
 
-[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.schema.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/SjekkMidlertidigForbud/payload.json)
 
 Returmeldingstype: 
-- `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.mottatt`
-- `no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.resultat`
+- `no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.mottatt`
+- `no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.resultat`
 
-[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbud.sjekk.resultat.schema.json)
+[JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.resultat.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatMidlertidigForbud.json)
 
