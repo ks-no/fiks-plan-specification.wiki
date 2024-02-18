@@ -6,8 +6,9 @@ Følg lenkene til mer forklaring om brukstilfeller og brukerhistorier for hver m
 
 **Prefix**: `no.ks.fiks.plan.v2.innsyn`
 
-- [Finn planer for matrikkelenhet](Brukstilfelle-Finn-planer-for-matrikkelenhet) : `no.ks.fiks.plan.v2.innsyn.planerformatrikkelenhet.finn`
-- [Finn planer for adresse](Brukstilfelle-Finn-planer-for-adresse) : `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn`
+- [Finn planer for matrikkelenhet](Brukstilfelle-Finn-planer-for-matrikkelenhet) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet`
+- [Finn planer for adresse](Brukstilfelle-Finn-planer-for-adresse) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse`
+- [Finn planer for flate](Brukstilfelle-Finn-planer-for-område) : `no.ks.fiks.plan.v2.innsyn.arealplan.finn.for.flate`
 - [Finn planer](Brukstilfelle-Finn-planer) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn`
 - [Finn dispensasjoner](Brukstilfelle-Finn-dispensasjoner) : `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn`
 - [Finn planbehandlinger](Brukstilfelle-Finn-planbehandlinger) : `no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn`
@@ -18,10 +19,8 @@ Følg lenkene til mer forklaring om brukstilfeller og brukerhistorier for hver m
 - [Hent kodeliste](Brukstilfelle-Hent-kodeliste) : `no.ks.fiks.plan.v2.innsyn.kodeliste.hent`
 - [Finn plandokumenter](Brukstilfelle-Finn-plandokumenter) : `no.ks.fiks.plan.v2.innsyn.plandokumenter.finn`
 - [Hent planfil](Brukstilfelle-Hent-planfil) :  `no.ks.fiks.plan.v2.innsyn.planfil.hent`
-- [Finn planer for område](Brukstilfelle-Finn-planer-for-område)
-- [Hent bbox for plan](Brukstilfelle-Hent-bbox-for-plan)
-- [Hent planområder](Brukstilfelle-Hent-planområder)
-- [Sjekk midlertidig forbud](Brukstilfelle-Sjekk-midlertidig-forbud)
+- [Hent planområder](Brukstilfelle-Hent-planområder) : `no.ks.fiks.plan.v2.innsyn.planomraader.hent`
+- [Finn midlertidig forbud](Brukstilfelle-Sjekk-midlertidig-forbud) : `no.ks.fiks.plan.v2.innsyn.midlertidigeforbudmottiltak.finn`
 
 ### Meldingsprotokoller som planregister må støtte mottak av for oppdatering 
 
@@ -44,4 +43,12 @@ Fra eByggesak:
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak) : `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer`
+
+## Brukstilfeller og meldingstyper som er tatt bort
+
+### Hent bbox for plan
+Issue: https://github.com/ks-no/fiks-plan-specification/issues/39
+Meldingstyper/skjema: 
+- `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.schema.json`
+- `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.schema.json`
 
