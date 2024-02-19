@@ -32,12 +32,13 @@ De er da refert til i skjema.
 
 - [`no.ks.fiks.plan.v2.felles.arealplan.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.arealplan.schema.json)
 - [`no.ks.fiks.plan.v2.felles.dispensasjon.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.dispensasjon.schema.json)
+- [`no.ks.fiks.plan.v2.felles.dokument.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.dokument.schema.json)
+- [`no.ks.fiks.plan.v2.felles.flate.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.flate.schema.json)
+- [`no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json)
 - [`no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json)
 - [`no.ks.fiks.plan.v2.felles.planbehandling.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.planbehandling.schema.json)
-- [`no.ks.fiks.plan.v2.felles.plandokument.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.plandokument.schema.json)
 - [`no.ks.fiks.plan.v2.felles.posisjon.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.posisjon.schema.json)
 - [`no.ks.fiks.plan.v2.felles.saksnummer.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.saksnummer.schema.json)
-- [`no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.midlertidigforbud.schema.json)
 
 ### Innsynsmeldinger
 
@@ -50,26 +51,22 @@ De er da refert til i skjema.
 |                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn`                         | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.schema.json)                         |
 |                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse`             | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse.schema.json)             |
 |                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet`      | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet.schema.json)      |
-|                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.omraade`             | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet.schema.json)      |
+|                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.flate`               | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.flate.schema.json)               |
 |                | `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat`                | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat.schema.json)                |
-|                | `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent`                         | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.schema.json)                         |
-|                | `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.resultat`                | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.resultat.schema.json)                |
 |                | `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn`                      | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn.schema.json)                      |
 |                | `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn.resultat`             | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn.resultat.schema.json)             |
 |                | `no.ks.fiks.plan.v2.innsyn.dokumentfil.hent`                         | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.dokumentfil.hent.schema.json)                         |
 |                | `no.ks.fiks.plan.v2.innsyn.dokumentfil.hent.resultat`                | -                                                                                                                                                           |
-|                | `no.ks.fiks.plan.v2.innsyn.gjeldendeplanbestemmelser.hent`           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.gjeldendeplanbestemmelser.hent.schema.json)           |
-|                | `no.ks.fiks.plan.v2.innsyn.gjeldendeplanbestemmelser.hent.resultat`  | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.gjeldendeplanbestemmelser.hent.resultat.schema.json)  |
+|                | `no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent`             | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent.schema.json)             |
+|                | `no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent.resultat`    | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent.resultat.schema.json)    |
 |                | `no.ks.fiks.plan.v2.innsyn.kodeliste.hent`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.kodeliste.hent.schema.json)                           |
 |                | `no.ks.fiks.plan.v2.innsyn.kodeliste.hent.resultat`                  | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.kodeliste.hent.resultat.schema.json)                  |
 |                | `no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn`          | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.schema.json)          |
 |                | `no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.resultat` | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.midlertidigforbudmottiltak.finn.resultat.schema.json) |
 |                | `no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn`                    | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn.schema.json)                    |
 |                | `no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn.resultat`           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn.resultat.schema.json)           |
-|                | `no.ks.fiks.plan.v2.innsyn.plandokumenter.hent`                      | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.plandokumenter.hent.schema.json)                      |
-|                | `no.ks.fiks.plan.v2.innsyn.plandokumenter.hent.resultat`             | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.plandokumenter.hent.resultat.schema.json)             |
-|                | `no.ks.fiks.plan.v2.innsyn.planomraader.finn`                        | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planomraader.finn.schema.json)                        |
-|                | `no.ks.fiks.plan.v2.innsyn.planomraader.finn.resultat`               | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planomraader.finn.resultat.schema.json)               |
+|                | `no.ks.fiks.plan.v2.innsyn.planomraader.hent`                        | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planomraader.hent.schema.json)                        |
+|                | `no.ks.fiks.plan.v2.innsyn.planomraader.hent.resultat`               | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planomraader.hent.resultat.schema.json)               |
 |                | `no.ks.fiks.plan.v2.innsyn.relaterteplaner.hent`                     | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.relaterteplaner.hent.schema.json)                     |
 |                | `no.ks.fiks.plan.v2.innsyn.realterteplaner.hent.resultat`            | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.relaterteplaner.hent.resultat.schema.json)            |
 
