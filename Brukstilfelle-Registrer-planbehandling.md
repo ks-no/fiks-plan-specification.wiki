@@ -36,6 +36,9 @@ Tilbakemelding kan også være:
 - `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
+### Sekvensdiagram
+
+![Registrer-planbehandling-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer/sequence-diagram.svg)
 
 ### Klassediagrammer 
 
