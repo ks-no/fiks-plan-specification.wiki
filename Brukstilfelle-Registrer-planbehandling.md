@@ -20,7 +20,10 @@ Bruk av planstatus og planbehandlingstype er beskrevet nærmere for:
   - [Mottatt klage](Brukstilfelle-Mottatt-klage) 
   - avklares nærmere Avgjørelse fra statsforvalter - Klage tatt til følge - kandidat - (ny sluttbehandling, nytt offentlig ettersyn, nytt ...)
 
-En kan også støtte seg til arbeidet i Fellestjenester Plan med sjekklister som viser hvor i saksbehandlingen registrer planbehandling kan benyttes - https://dibk.atlassian.net/wiki/spaces/FP/pages/2490138687/Sjekkliste+for+private+planforslag
+#### Sjekklister
+En kan også støtte seg til arbeidet i Fellestjenester Plan med sjekklister som viser hvor i saksbehandlingen registrer planbehandling kan benyttes - [sjekklister](https://dibk.atlassian.net/wiki/spaces/FP/pages/2490138687/Sjekkliste+for+private+planforslag)
+
+### Meldingstyper
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
@@ -34,9 +37,9 @@ Tilbakemelding kan også være:
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
 
-### Klassediagrammer utledet av skjema for registrer planbehandling
+### Klassediagrammer 
 
-Disse klassediagrammene er separert da de blir generert fra skjema.
+Disse klassediagrammene utledet av skjema for registrer planbehandling og er separert da de blir generert fra skjema.
 Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram. 
 
 #### Registrer planbehandling
@@ -69,12 +72,18 @@ Skjema: [no.ks.fiks.plan.v2.felles.dokument.schema.json](https://github.com/ks-n
 
 ![dokument](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.dokument/dokument.svg)
 
+### Test-kode
+
+Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding sammen med de genererte modellene basert på skjema.
+
+Dette finner man her: [RegistrerPlanbehandlingTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/RegistrerPlanbehandlingTests.cs)
+
 ### Kodelister
 
 _kommer_
 
-### Tidlig klassediagram modell
+### Klassediagram fra tidlig fase
 Dette er en tidlig modell som ble brukt for arbeidet med skjema.
-Denne er ikke nødvendigvis i samsvar med skjema lenger. Dette kan tas bort når Fiks Plan ferdigstilles. 
+De generte klassediagrammene skal kobles sammen tilsvarende som denne og denne kan tas bort når Fiks Plan er ferdig.
 
 ![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/RegistrerPlanbehandling.png)
