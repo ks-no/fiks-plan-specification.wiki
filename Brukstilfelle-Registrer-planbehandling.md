@@ -22,8 +22,6 @@ Bruk av planstatus og planbehandlingstype er beskrevet nærmere for:
 
 En kan også støtte seg til arbeidet i Fellestjenester Plan med sjekklister som viser hvor i saksbehandlingen registrer planbehandling kan benyttes - https://dibk.atlassian.net/wiki/spaces/FP/pages/2490138687/Sjekkliste+for+private+planforslag
 
-![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/RegistrerPlanbehandling.png)
-
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 Forventet resultat:
@@ -35,3 +33,48 @@ Tilbakemelding kan også være:
 - `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
+
+### Klassediagrammer utledet av skjema for registrer planbehandling
+
+Disse klassediagrammene er separert da de blir generert fra skjema.
+Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram. 
+
+#### Registrer planbehandling
+Skjema: [no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
+
+![RegistrerPlanbehandling](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer/planbehandling-registrer.svg)
+
+#### NasjonalArealplanId
+Skjema: [no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json)
+
+![nasjonalarealplanid](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.nasjonalarealplanid/nasjonalarealplanid.svg)
+
+#### Planbehandling
+Skjema: [no.ks.fiks.plan.v2.felles.planbehandling.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.planbehandling.schema.json)
+
+![planbehandling](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.planbehandling/planbehandling.svg)
+
+#### Posisjon
+Skjema: [no.ks.fiks.plan.v2.felles.posisjon.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.posisjon.schema.json)
+
+![posisjon](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.posisjon/posisjon.svg)
+
+#### Saksnummer
+Skjema: [no.ks.fiks.plan.v2.felles.saksnummer.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.saksnummer.schema.json)
+
+![saksnummer](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.saksnummer/saksnummer.svg)
+
+#### Dokument
+Skjema: [no.ks.fiks.plan.v2.felles.dokument.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.dokument.schema.json)
+
+![dokument](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.dokument/dokument.svg)
+
+### Kodelister
+
+_kommer_
+
+### Tidlig klassediagram modell
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Denne er ikke nødvendigvis i samsvar med skjema lenger. Dette kan tas bort når Fiks Plan ferdigstilles. 
+
+![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/RegistrerPlanbehandling.png)
