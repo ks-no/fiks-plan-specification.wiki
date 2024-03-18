@@ -6,7 +6,7 @@ Kommunen har besluttet at planprosessen starter opp.
 
 ### Meldingstyper
 
-**Registrer planbehandling**: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
+[Registrer planbehandling](Brukstilfelle-Registrer-planbehandling.md): `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
 

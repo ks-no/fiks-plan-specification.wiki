@@ -42,7 +42,7 @@ Tilbakemelding kan også være:
 
 ### Klassediagrammer 
 
-Disse klassediagrammene utledet av skjema for registrer planbehandling og er separert da de blir generert fra skjema.
+Disse klassediagrammene er utledet av skjema for registrer planbehandling og er separert da de blir generert fra hvert skjema for seg selv.
 Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram. 
 
 #### Registrer planbehandling

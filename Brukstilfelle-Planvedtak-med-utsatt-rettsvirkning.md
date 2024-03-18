@@ -6,6 +6,8 @@ Reguleringsplan vil kun ha rettsvirkning hvis innsigelsen(e) er trukket tilbake 
 
 ![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/PlanvedtakUtsattRettsvirkning.png)
 
+### Meldingstyper
+
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [JsonSchema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)
@@ -14,6 +16,16 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
 [Plandokumenter](https://github.com/ks-no/fiks-plan-client-dotnet/tree/main/KS.Fiks.Plan.Client/Samples/Requests/PlanvedtakMedUtsattRettsvirkning/Attachments)
 
-Returmeldingstype: 
+Forventet resultat:
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`
 - `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`
+
+Tilbakemelding kan også være:
+
+- `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
+- `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
+
+### Relaterte brukstilfeller
+Se her for mer detaljer om bruk av **registrer planbehandling**
+
+- [Brukstilfelle - Registrer planbehandling](Brukstilfelle-registrer-planbehandling)
