@@ -23,6 +23,13 @@ Bruk av planstatus og planbehandlingstype er beskrevet nærmere for:
 #### Sjekklister
 En kan også støtte seg til arbeidet i Fellestjenester Plan med sjekklister som viser hvor i saksbehandlingen registrer planbehandling kan benyttes - [sjekklister](https://dibk.atlassian.net/wiki/spaces/FP/pages/2490138687/Sjekkliste+for+private+planforslag)
 
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
+
+![RegistrerPlanbehandling](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/RegistrerPlanbehandling.png)
+
+
 ### Meldingstyper
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
@@ -40,7 +47,7 @@ Tilbakemelding kan også være:
 
 ![Registrer-planbehandling-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer/sequence-diagram.svg)
 
-### Klassediagrammer 
+### Klassediagrammer fra skjema
 
 Disse klassediagrammene er utledet av skjema for registrer planbehandling og er separert da de blir generert fra hvert skjema for seg selv.
 Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram. 
@@ -84,9 +91,3 @@ Dette finner man her: [RegistrerPlanbehandlingTests.cs](https://github.com/ks-no
 ### Kodelister
 
 _kommer_
-
-### Klassediagram fra tidlig fase
-Dette er en tidlig modell som ble brukt for arbeidet med skjema.
-De generte klassediagrammene skal kobles sammen tilsvarende som denne og denne kan tas bort når Fiks Plan er ferdig.
-
-![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/RegistrerPlanbehandling.png)

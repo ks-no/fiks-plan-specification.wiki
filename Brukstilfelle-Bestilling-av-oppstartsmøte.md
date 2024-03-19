@@ -6,7 +6,11 @@ Hvis ikke kommunen selv er forslagsstiller, sender forslagsstiller inn et planin
 
 Ref til pbl § 12-8 og forskrift om behandling av private planforslag.
 
-![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/BestillingAvOppstartsm%C3%B8te.png)
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/BestillingAvOppstartsm%C3%B8te.png)
 
 ### Meldingstyper
 

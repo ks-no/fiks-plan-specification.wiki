@@ -2,7 +2,11 @@
 
 Kommunen har besluttet å sende planen på høring og offentlig ettersyn. Kommunen overtar ansvaret for å gjennomføre planprosessen.
 
-![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/BesluttetOffentligEttersyn.png)
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/BesluttetOffentligEttersyn.png)
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`
 
