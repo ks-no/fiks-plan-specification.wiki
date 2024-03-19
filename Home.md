@@ -20,5 +20,7 @@ Grensesnittet er under utvikling og skal etter planen støtte brukerbehov hos en
 
 ### [Kodelister](Kodelister)
 
-### [Klassediagram](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/ClassDiagrams/README.md)
+### [Klassediagram for meldingstyper / skjema](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/ClassDiagrams/README.md)
+
+### [UML modeller fra GI-Plan prosjektet](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Models/GI-Plan/README.md)
 

@@ -4,25 +4,6 @@ Protokollen har flere meldingstyper, noen med tilhørende skjema som følger med
 
 Meldingstypene i protokollen og hvordan de henger sammen er definert i json-filen [meldingstyper.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/meldingstyper/meldingstyper.json)
 
-## Kart over meldingstypene
-
-Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
-
-### Forklaringer til meldingstyper.json
-
-**id**: Navn på meldingstypen.
-
-**harPayload**: Skal melding inneholde payload.
-
-**payloadFilnavn**: Navnet payload-filen skal ha. Payload er meldingen som skal være i henhold til skjemaet som tilhører denne meldingstypen.
-
-**kanSvareMed**: Meldingstyper denne meldingen kan svare med. Typisk en respons, kvittering, mottatt eller eventuelle feilmeldinger.
-
-**erSvarPaa**: Hvilken melding(er) er denne meldingen et svar på.
-
-
-![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Schema/V2/meldingstyper/meldingstyper.svg)
-
 
 ## Skjema og meldingstyper
 
@@ -42,7 +23,7 @@ De er da refert til i skjema.
 
 ### Innsynsmeldinger
 
-| Brukerhistorie | Meldingsnavn                                                         | Skjema                                                                                                                                                      |
+| Brukerhistorie | Meldingsnavn                                                         | Lenke til skjema                                                                                                                                            |
 |----------------|----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |                | `no.ks.fiks.plan.v2.innsyn.aktoerer.hent`                            | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.aktoerer.hent.schema.json)                            |
 |                | `no.ks.fiks.plan.v2.innsyn.aktoerer.hent.resultat`                   | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.aktoerer.hent.resultat.schema.json)                   |
@@ -73,32 +54,32 @@ De er da refert til i skjema.
 
 ### Oppdateringsmeldinger
 
-| Meldingsnavn                                                                     | Skjema                                                                                                                                                       |
-|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`                              | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.schema.json)                   |
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.mottatt`                      | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.kvittering`                   | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`                               | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json)                    |
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.mottatt`                       | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat`                      | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat.schema.json)           |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.schema.json)                |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.mottatt`                   | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.kvittering`                | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer`                          | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.schema.json)               |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.mottatt`                  | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.resultat`                 | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.resultat.schema.json)      |
-| `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer`            | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.schema.json) |
-| `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.mottatt`    | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.kvittering` | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer`                       | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json)            |
-| `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.mottatt`               | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.kvittering`            | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`                        | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)             |
-| `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`                | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`             | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.schema.json)                |
-| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.mottatt`                   | tom melding                                                                                                                                                  |
-| `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.kvittering`                | tom melding                                                                                                                                                  |
+| Brukerhistorie | Meldingsnavn                                                                     | Lenke til skjema                                                                                                                                             |
+|----------------|----------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`                              | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.schema.json)                   |
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.mottatt`                      | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.kvittering`                   | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`                               | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json)                    |
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.mottatt`                       | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat`                      | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.resultat.schema.json)           |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.schema.json)                |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.mottatt`                   | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.oppdater.kvittering`                | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer`                          | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.schema.json)               |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.mottatt`                  | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.resultat`                 | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer.resultat.schema.json)      |
+|                | `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer`            | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.schema.json) |
+|                | `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.mottatt`    | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer.kvittering` | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer`                       | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json)            |
+|                | `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.mottatt`               | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.kvittering`            | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer`                        | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.schema.json)             |
+|                | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.mottatt`                | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planbehandling.registrer.kvittering`             | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer`                           | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.schema.json)                |
+|                | `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.mottatt`                   | tom melding                                                                                                                                                  |
+|                | `no.ks.fiks.plan.v2.oppdatering.planomraade.registrer.kvittering`                | tom melding                                                                                                                                                  |
 
 ### Feilmeldinger
 
@@ -107,3 +88,23 @@ De er da refert til i skjema.
 | `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel.schema.json) |
 | `no.ks.fiks.plan.v2.feilmelding.serverfeil`          | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.feilmelding.serverfeil.schema.json)          |
 | `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` | [json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel.schema.json) |
+
+
+## Kart over meldingstypene
+
+Dette kartet er generert ut i fra `meldingstyper.json` vha PlantUML
+
+### Forklaringer til meldingstyper.json
+
+**id**: Navn på meldingstypen.
+
+**harPayload**: Skal melding inneholde payload.
+
+**payloadFilnavn**: Navnet payload-filen skal ha. Payload er meldingen som skal være i henhold til skjemaet som tilhører denne meldingstypen.
+
+**kanSvareMed**: Meldingstyper denne meldingen kan svare med. Typisk en respons, kvittering, mottatt eller eventuelle feilmeldinger.
+
+**erSvarPaa**: Hvilken melding(er) er denne meldingen et svar på.
+
+
+![meldingstyper](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Schema/V2/meldingstyper/meldingstyper.svg)
