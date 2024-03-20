@@ -35,7 +35,8 @@ Fra ePlansak:
    - [Trukket planforslag](Brukstilfelle-Trukket-planforslag) 
    - [Utgått/erstattet](Brukstilfelle-Utgått-Erstattet) 
    - [Overstyrt](Brukstilfelle-Overstyrt) 
- - Forenklet endring av reguleringsplan - (?) //TODO Er denne aktuell eller skal vi ta denne bort?
+- Forenklet endring av reguleringsplan - (?) //TODO Er denne aktuell eller skal vi ta denne bort?
+- [Forenklet planbehandling](Brukstilfelle-Forenklet-planbehandling) : _under arbeid_
 
 Fra eByggesak:
 - [Registrer dispensasjon fra plan](Brukstilfelle-Registrer-dispensasjon-fra-plan) : `no.ks.fiks.plan.v2.oppdatering.dispensasjon.registrer`
