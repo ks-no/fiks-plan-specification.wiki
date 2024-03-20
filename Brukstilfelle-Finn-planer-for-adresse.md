@@ -1,19 +1,62 @@
 # Brukstilfelle - Finn planer for adresse
 
-![Finn planer for adresse](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/FinnPlanerForAdresse.png)
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
 
-Meldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn`
+![Finn planer for adresse](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/FinnPlanerForAdresse.png)
+
+### Meldingstyper
+
+Meldingstype: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.schema.json)
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/main/Dokumentasjon/V2/Samples/Requests/FinnPlanerForAdresse/payload.json)
 
-Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.resultat`
+Returmeldingstype: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat`
 
 [Json Schema](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.planerforadresse.finn.resultat.schema.json)
 
 [Returmelding](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/sampleResultatPlanerForAdresse.json)
 
-Relaterte brukerhistorier: 
+### Sekvensdiagram
+
+![Finn-arealplaner-for-adresse-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse/sequence-diagram.svg)
+
+### Klassediagrammer fra skjema
+
+Disse klassediagrammene er utledet av skjema og er separert da de blir generert fra hvert skjema for seg selv.
+Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram.
+
+#### Finn arealplaner for adresse
+Skjema: [no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse.schema.json)
+
+![FinnArealplaner](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse/arealplaner-finn-for-adresse.svg)
+
+#### Finn arealplaner for adresse resultat
+Skjema: [no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat.schema.json)
+
+![FinnArealplaner](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat/arealplaner-finn-resultat.svg)
+
+#### Arealplan
+Skjema: [no.ks.fiks.plan.v2.felles.arealplan.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.arealplan.schema.json)
+
+![nasjonalarealplanid](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.arealplan/arealplan.svg)
+
+#### NasjonalArealplanId
+Skjema: [no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.nasjonalarealplanid.schema.json)
+
+![nasjonalarealplanid](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.nasjonalarealplanid/nasjonalarealplanid.svg)
+
+### Test-kode
+
+Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding sammen med de genererte modellene basert på skjema.
+
+Dette finner man her: [FinnArealplanerForAdresseTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/FinnArealplanerForAdresseTests.cs)
+
+
+
+### Relaterte brukerhistorier: 
 - [(154)](Brukerhistorier.md#nummer-154) Innsynsbruker: Jeg får enkelt opp informasjon om hva eiendommen er regulert til
 - [(155)](Brukerhistorier.md#nummer-155) Innsynsbruker: Jeg får enkelt opp informasjon om hvilke reguleringsbestemmelser, med tilhørende dokumenter som gjelder for min eiendom
