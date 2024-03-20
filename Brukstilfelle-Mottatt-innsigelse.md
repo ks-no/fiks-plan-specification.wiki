@@ -6,6 +6,15 @@ Kommunen har mottat innsigelse fra innsigelsesmyndighet.
 
 [Innsigelse i reguleringsplanveileder](https://www.regjeringen.no/no/dokumenter/reguleringsplanveileder/id2609532/?ch=6#id0140)
 
+#### Avklaringer med NPAD
+
+- Hvordan håndterer man at eventuelt deler av planen får forskjellig vedtaksdato pga uoppklart innsigelse.
+
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
+
+
 ![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/MottattInnsigelse.png)
 
 ### Meldingstyper
