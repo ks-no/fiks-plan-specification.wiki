@@ -8,7 +8,7 @@ Følg lenkene til mer forklaring om brukstilfeller og brukerhistorier for hver m
 
 - [Finn planer for matrikkelenhet](Brukstilfelle-Finn-planer-for-matrikkelenhet) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.matrikkelenhet`
 - [Finn planer for adresse](Brukstilfelle-Finn-planer-for-adresse) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.for.adresse`
-- [Finn planer for flate](Brukstilfelle-Finn-planer-for-område) : `no.ks.fiks.plan.v2.innsyn.arealplan.finn.for.flate`
+- [Finn planer for flate](Brukstilfelle-Finn-planer-for-flate) : `no.ks.fiks.plan.v2.innsyn.arealplan.finn.for.flate`
 - [Finn planer](Brukstilfelle-Finn-planer) : `no.ks.fiks.plan.v2.innsyn.arealplaner.finn`
 - [Finn dispensasjoner](Brukstilfelle-Finn-dispensasjoner) : `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn`
 - [Finn planbehandlinger](Brukstilfelle-Finn-planbehandlinger) : `no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn`
