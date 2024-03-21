@@ -24,7 +24,6 @@ Forventet resultat: `no.ks.fiks.plan.v2.innsyn.arealplaner.finn.resultat`
 
 ![Finn-arealplaner-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.innsyn.arealplaner.finn/sequence-diagram.svg)
 
-
 ### Klassediagrammer fra skjema
 
 Disse klassediagrammene er utledet av skjema og er separert da de blir generert fra hvert skjema for seg selv.
