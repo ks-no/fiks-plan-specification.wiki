@@ -50,7 +50,6 @@ Forventet resultat: `no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent.resu
 
 [Eksempel](https://github.com/ks-no/fiks-plan-specification/blob/master/Dokumentasjon/V2/Samples/Responses/Planregister/samplePlanbestemmelser.json)
 
-
 ### Sekvensdiagram
 
 ![Finn-arealplaner-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent/sequence-diagram.svg)
