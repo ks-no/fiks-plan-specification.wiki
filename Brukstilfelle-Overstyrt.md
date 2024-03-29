@@ -4,7 +4,13 @@ Tjenesten kan benyttes for å oppdatere arealplanen.
 
 **Planstatus** for **Vedtatt opphevelse** er koden`8 - Overstyrt` fra kodelisten [`no.ks.fiks.plan.v2.kodelister.planstatuser`](https://github.com/ks-no/fiks-plan-specification/tree/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.planstatuser)
 
-![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OppdaterArealplan.png)
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
+
+![](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/OppdaterArealplan.png)
+
+### Meldingstyper
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`
 
@@ -14,3 +20,8 @@ Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater`
 Forventet resultat: 
 - `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.mottatt`
 - `no.ks.fiks.plan.v2.oppdatering.arealplan.oppdater.kvittering`
+
+### Relaterte brukstilfeller
+Se her for mer detaljer om bruk av **oppdater arealplan**
+
+- [Brukstilfelle - Oppdater arealplan](Brukstilfelle-Oppdater-arealplan.md)

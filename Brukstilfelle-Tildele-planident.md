@@ -1,7 +1,12 @@
-# Brukstilfelle - Tildele planident
+# Brukstilfelle - Tildele planident / Opprett arealplan
 
-![OpprettArealplan](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Images/Modeller/OpprettArealplan.png)
+### Modell fra GI-Plan
+Dette er en tidlig modell som ble brukt for arbeidet med skjema.
+Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.
 
+![OpprettArealplan](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/Models/GI-Plan/OpprettArealplan.png)
+
+### Meldingstyper
 
 Meldingstype: `no.ks.fiks.plan.v2.oppdatering.arealplan.opprett`
 
@@ -26,5 +31,20 @@ Tilbakemelding kan også være:
 - `no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel` ved feil på struktur i forespørsel fra klient
 - `no.ks.fiks.plan.v2.feilmelding.serverfeil` ved feil på serverside som gjør at en ikke kan levere svar på forespørsel
 
-Relaterte brukerhistorier:
+### Sekvensdiagram
+
+![Opprett-arealplan-sekvensdiagram](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/SequenceDiagrams/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett/sequence-diagram.svg)
+
+### Klassediagrammer fra skjema
+
+Disse klassediagrammene er utledet av skjema og er separert da de blir generert fra hvert skjema for seg selv.
+Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram.
+
+#### Registrer planavgrensning
+Skjema: [no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json)
+
+![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer/planavgrensning-registrer.svg)
+
+
+### Relaterte brukerhistorier:
 - [(8)](Brukerhistorier.md#nummer-8) Jeg får enkelt opprettet unik nasjonal arealplan-ID i planregisteret - på en måte som sikrer at følgende påkrevde egenskaper blir  identiske i planregister og saksystem: ...
