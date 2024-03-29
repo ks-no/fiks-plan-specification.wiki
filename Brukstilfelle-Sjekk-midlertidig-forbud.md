@@ -67,7 +67,7 @@ Skjema: [no.ks.fiks.plan.v2.felles.saksnummer.schema.json](https://github.com/ks
 
 Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding sammen med de genererte modellene basert på skjema.
 
-Dette finner man her: [FinnMidlertidigeForbudMotTiltak.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/FinnMidlertidigeForbudMotTiltakTests.cs)
+Dette finner man her: [FinnMidlertidigeForbudMotTiltakTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/FinnMidlertidigeForbudMotTiltakTests.cs)
 
 
 ### Relaterte brukerhistorier:

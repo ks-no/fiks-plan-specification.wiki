@@ -40,10 +40,22 @@ Tilbakemelding kan også være:
 Disse klassediagrammene er utledet av skjema og er separert da de blir generert fra hvert skjema for seg selv.
 Når Fiks Plan er ferdig og det ikke skal gjøres noen flere endringer kan vi få alt inn i samme diagram.
 
-#### Registrer planavgrensning
-Skjema: [no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer.schema.json)
+#### Opprett arealplan
+Skjema: [no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett.schema.json)
 
-![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.oppdatering.planavgrensning.registrer/planavgrensning-registrer.svg)
+![RegistrerPlanavgrensning](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.oppdatering.arealplan.opprett/arealplan-opprett.svg)
+
+#### Saksnummer
+Skjema: [no.ks.fiks.plan.v2.felles.saksnummer.schema.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/no.ks.fiks.plan.v2.felles.saksnummer.schema.json)
+
+![saksnummer](https://raw.githubusercontent.com/ks-no/fiks-plan-specification/main/Dokumentasjon/V2/ClassDiagrams/no.ks.fiks.plan.v2.felles.saksnummer/saksnummer.svg)
+
+
+### Test-kode
+
+Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding sammen med de genererte modellene basert på skjema.
+
+Dette finner man her: [OpprettArealplanTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/OpprettArealplanTests.cs)
 
 
 ### Relaterte brukerhistorier:
