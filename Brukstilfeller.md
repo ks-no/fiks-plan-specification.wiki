@@ -49,6 +49,7 @@ Andre:
 
 ### Hent bbox for plan
 Issue: https://github.com/ks-no/fiks-plan-specification/issues/39
+
 Meldingstyper/skjema: 
 - `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.schema.json`
 - `no.ks.fiks.plan.v2.innsyn.bboxforplan.hent.schema.json`
