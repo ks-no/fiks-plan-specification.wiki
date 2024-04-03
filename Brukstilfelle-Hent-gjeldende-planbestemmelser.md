@@ -4,6 +4,8 @@ _Under arbeid_
 
 Gjeldene = nåværende og gjeldende i en bestemt tidsperiode eller situasjon
 
+Det som har rettsvirkning?
+
 ### Modell fra GI-Plan
 Dette er en tidlig modell som ble brukt for arbeidet med skjema.
 
