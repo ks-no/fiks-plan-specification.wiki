@@ -36,6 +36,15 @@ Se her for mer detaljer om bruk av **registrer planbehandling**
 
 - [Brukstilfelle - Registrer planbehandling](Brukstilfelle-registrer-planbehandling)
 
+### Test-kode
+
+Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding for dette brukstilfellet sammen med de genererte modellene basert på skjema.
+
+Testen produserer også eksempel json som er refert til ovenfor.
+
+Dette finner man i testen `Bestilling_Av_Oppstartsmoete_Registrer_Planbehandling()` her: [RegistrerPlanbehandlingTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/RegistrerPlanbehandlingTests.cs)
+
+
 
 ### Relaterte brukerhistorier
 - [(44)](Brukerhistorier.md#nummer-44) Jeg ønsker i minst mulig grad å manuelt håndtere, lete etter, laste ned  dokument for å kunne vise dem i planregisteret.

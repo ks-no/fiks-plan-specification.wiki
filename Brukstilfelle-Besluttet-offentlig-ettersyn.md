@@ -36,6 +36,8 @@ Se her for mer detaljer om bruk av **registrer planbehandling**
 
 Det er skrevet enkel test-kode som validerer mot skjema og viser hvordan man kan bygge en melding for dette brukstilfellet sammen med de genererte modellene basert på skjema.
 
+Testen produserer også eksempel json som er refert til ovenfor.
+
 Dette finner man i testen `Besluttet_Offentlig_Ettersyn_Registrer_Planbehandling()` her: [RegistrerPlanbehandlingTests.cs](https://github.com/ks-no/fiks-plan-models-dotnet/blob/main/KS.Fiks.Plan.Models.V2.IntegrationTests/ValidateModelTests/RegistrerPlanbehandlingTests.cs)
 
 
