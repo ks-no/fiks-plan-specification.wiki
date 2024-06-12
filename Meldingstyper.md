@@ -15,35 +15,35 @@ Fiks Plan V2 vil når den blir ferdig releaset ha tydelig beskrevet hvilke tjene
 
 _Under arbeid_
 
-Prioritering er en vekting på prioritert implementering/testing fra 1-6 hvor 1 er viktigst og 6 er minst viktig.  
+Prioritering er en vekting på prioritert implementering/testing fra 1-3 hvor 1 er må, 2 er bør og 3 er ønsket.  
 
 Ferdig/Pilot viser til om meldingstypen kan ansees som ferdig i Fiks Plan V2 eller om den fremdeles ansees som i pilot og kan endres innenfor denne versjonen.
 
-| Tjeneste                             | Prioritering | Ferdig/Pilot |
-|--------------------------------------|--------------|--------------|
-| Hent Aktører                         |              |              |
-| Hent Arealplan                       |              |              |
-| Finn Arealplaner                     |              |              |
-| Finn Arealplaner (adresse)           |              |              |
-| Finn Arealplaner (matrikkelenhet)    |              |              |
-| Finn Arealplaner (flate)             |              |              |
-| Finn Dispensasjoner                  |              |              |
-| Hent Dokumentfil                     |              |              |
-| Hent Gjeldende Plandokumenter        |              |              |
-| Hent Kodeliste                       |              |              |
-| Finn Midlertidigforbudmottiltak      |              |              |
-| Finn Planbehandlinger                |              |              |
-| Hent Planomraader                    |              |              |
-| Hent Relaterteplaner                 |              |              |
-| Oppdater Arealplan                   |              |              |
-| Opprett Arealplan                    |              |              |
-| Oppdater Dispensasjon                |              |              |
-| Registrer Dispensasjon               |              |              |
-| Registrer midlergidigforbudmottiltak |              |              |
-| Registrer Planavgrensning            |              |              |
-| Registrer Planbehandling             |              |              |
-| Registrer Planomraade                |              |              |
-| Registrer gjeldendeplandokumenter    |              |              |
+| Tjeneste                             | Prioritering | Ferdig/Pilot | Sees i sammenheng med                          |
+|--------------------------------------|--------------|--------------|------------------------------------------------|
+| Hent Aktører                         |              |              |                                                |
+| Hent Arealplan                       | 1            |              | Byggesak og innbyggertjeneste                  |
+| Finn Arealplaner                     |              |              |                                                |
+| Finn Arealplaner (adresse)           | 1            |              | Innbyggertjeneste                              |
+| Finn Arealplaner (matrikkelenhet)    | 1            |              | Byggesak                                       |
+| Finn Arealplaner (flate)             | 1            |              | Plansaksbehandling                             | 
+| Finn Dispensasjoner                  |              |              |                                                |
+| Hent Dokumentfil                     |              |              |                                                |
+| Hent Gjeldende Plandokumenter        |              |              |                                                |
+| Hent Kodeliste                       |              |              |                                                |
+| Finn Midlertidigforbudmottiltak      |              |              |                                                |
+| Finn Planbehandlinger                |              |              |                                                |
+| Hent Planomraader                    |              |              |                                                |
+| Hent Relaterteplaner                 |              |              |                                                |
+| Oppdater Arealplan                   |              |              |                                                |
+| Opprett Arealplan                    |              |              |                                                |
+| Oppdater Dispensasjon                |              |              |                                                |
+| Registrer Dispensasjon               |              |              |                                                |
+| Registrer midlergidigforbudmottiltak |              |              |                                                |
+| Registrer Planavgrensning            |              |              |                                                |
+| Registrer Planbehandling             |              |              |                                                |
+| Registrer Planomraade                |              |              |                                                |
+| Registrer gjeldendeplandokumenter    |              |              |                                                |
 
 
 
