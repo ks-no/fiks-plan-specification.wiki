@@ -13,39 +13,50 @@ Fiks Plan V2 vil når den blir ferdig releaset ha tydelig beskrevet hvilke tjene
 
 ## Tjenester
 
-_Under arbeid_
+_Under arbeid. Prioritering og Ferdig/Pilot vil endre seg. Tjenester kan også tas bort_
 
-Prioritering er en vekting på prioritert implementering/testing fra 1-3 hvor 1 er må, 2 er bør og 3 er ønsket.  
+Prioritering er en vekting på prioritert implementering/testing fra 1-3 hvor 1 er må, 2 er bør og 3 er uavklart.
+
+Tanken er at de som har 1 og 2 som prioritet er de som skal implementeres i tidlig pilot-fase nå fra "begge sider".
+
+Tjenester med prioritet 3 kan oppjusteres senere etter pilotering etter hvert som vi gjør oss erfaringer om behov. 
+Noen tjenester er satt til prioritet 3 nå gitt at vi ønsker å gjøre oss erfaringer med andre tjenester først.
 
 Ferdig/Pilot viser til om meldingstypen kan ansees som ferdig i Fiks Plan V2 eller om den fremdeles ansees som i pilot og kan endres innenfor denne versjonen.
 
-| Tjeneste                             | Prioritering | Ferdig/Pilot | Sees i sammenheng med                          |
-|--------------------------------------|--------------|--------------|------------------------------------------------|
-| Hent Aktører                         |              |              |                                                |
-| Hent Arealplan                       | 1            |              | Byggesak og innbyggertjeneste                  |
-| Finn Arealplaner                     |              |              |                                                |
-| Finn Arealplaner (adresse)           | 1            |              | Innbyggertjeneste                              |
-| Finn Arealplaner (matrikkelenhet)    | 1            |              | Byggesak                                       |
-| Finn Arealplaner (flate)             | 1            |              | Plansaksbehandling                             | 
-| Finn Dispensasjoner                  |              |              |                                                |
-| Hent Dokumentfil                     |              |              |                                                |
-| Hent Gjeldende Plandokumenter        |              |              |                                                |
-| Hent Kodeliste                       |              |              |                                                |
-| Finn Midlertidigforbudmottiltak      |              |              |                                                |
-| Finn Planbehandlinger                |              |              |                                                |
-| Hent Planomraader                    |              |              |                                                |
-| Hent Relaterteplaner                 |              |              |                                                |
-| Oppdater Arealplan                   |              |              |                                                |
-| Opprett Arealplan                    |              |              |                                                |
-| Oppdater Dispensasjon                |              |              |                                                |
-| Registrer Dispensasjon               |              |              |                                                |
-| Registrer midlergidigforbudmottiltak |              |              |                                                |
-| Registrer Planavgrensning            |              |              |                                                |
-| Registrer Planbehandling             |              |              |                                                |
-| Registrer Planomraade                |              |              |                                                |
-| Registrer gjeldendeplandokumenter    |              |              |                                                |
+Prioritering er gjort ut i fra det som trengs som minimum for byggesak, innbyggertjenester og plansak.
 
 
+| Tjeneste                             | Prioritering | Ferdig/Pilot | Sees i sammenheng med       |
+|--------------------------------------|--------------|--------------|-----------------------------|
+| Hent Aktører                         | 3            | Pilot        |                             |
+| Hent Arealplan                       | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| Finn Arealplaner                     | 3            | Pilot        |                             |
+| Finn Arealplaner (adresse)           | 1            | Pilot        | Innbyggertjeneste           |
+| Finn Arealplaner (matrikkelenhet)    | 1            | Pilot        | Byggesak                    |
+| Finn Arealplaner (flate)             | 1            | Pilot        | Plansaksbehandling          | 
+| Finn Dispensasjoner                  | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| Hent Dokumentfil                     | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| Hent Gjeldende Plandokumenter        | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| Hent Kodeliste                       | 3            | Pilot        |                             |
+| Finn Midlertidigforbudmottiltak      | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| Finn Planbehandlinger                | 3            | Pilot        |                             |
+| Hent Planomraader                    | 3            | Pilot        |                             |
+| Hent Relaterteplaner                 | 3            | Pilot        |                             |
+| Oppdater Arealplan                   | 2            | Pilot        | Plansak                     |
+| Opprett Arealplan                    | 1            | Pilot        | Plansak                     |
+| Oppdater Dispensasjon                | 2            | Pilot        | Byggesak                    |
+| Registrer Dispensasjon               | 1            | Pilot        | Byggesak                    |
+| Registrer Midlertidigforbudmottiltak | 3            | Pilot        |                             |
+| Registrer Planavgrensning            | Se Notat     | Pilot        | Se Notat                    |
+| Registrer Planbehandling             | 3            | Pilot        |                             |
+| Registrer Planomraade                | 1            | Pilot        | Plansak                     |
+| Registrer Gjeldendeplandokumenter    | 2            | Pilot        | Plansak                     |
+
+#### Notat:
+##### Registrer Planavgrensning:
+12.06.24 - Er tjenesten/skjema korrekt? Hva er formål? Forvirrende bruk av terminologi. 
+Denne må vi se nærmere på til neste møte. Er denne nødvendig hvis man kan bruke Registrer Planomraade?
 
 ## Skjema og meldingstyper som tilhører tjenestene
 
