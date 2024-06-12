@@ -48,15 +48,16 @@ Prioritering er gjort ut i fra det som trengs som minimum for byggesak, innbygge
 | Oppdater Dispensasjon                | 2            | Pilot        | Byggesak                    |
 | Registrer Dispensasjon               | 1            | Pilot        | Byggesak                    |
 | Registrer Midlertidigforbudmottiltak | 3            | Pilot        |                             |
-| Registrer Planavgrensning            | Se Notat     | Pilot        | Se Notat                    |
+| Registrer Planavgrensning            | Se Notat - 1 | Pilot        | Se Notat                    |
 | Registrer Planbehandling             | 3            | Pilot        |                             |
 | Registrer Planomraade                | 1            | Pilot        | Plansak                     |
 | Registrer Gjeldendeplandokumenter    | 2            | Pilot        | Plansak                     |
 
 #### Notat:
-##### Registrer Planavgrensning:
-12.06.24 - Er tjenesten/skjema korrekt? Hva er formål? Forvirrende bruk av terminologi. 
-Denne må vi se nærmere på til neste møte. Er denne nødvendig hvis man kan bruke Registrer Planomraade?
+##### 1 - Registrer Planavgrensning:
+Vi sjekker om tjenesten/skjema er korrekt utformet. Hva er formål? Det er litt forvirrende bruk av terminologi. 
+Er denne nødvendig hvis man kan bruke Registrer Planomraade? Vi må gjøre oss erfaringer under pilotering.
+Se [issue 104](https://github.com/ks-no/fiks-plan-specification/issues/104) for videre oppfølging.
 
 ## Skjema og meldingstyper som tilhører tjenestene
 
