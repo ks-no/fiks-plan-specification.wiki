@@ -26,34 +26,34 @@ Ferdig/Pilot viser til om meldingstypen kan ansees som ferdig i Fiks Plan V2 ell
 
 Prioritering er gjort ut i fra det som trengs som minimum for byggesak, innbyggertjenester og plansak.
 
-Følg lenkene under Tjeneste kolonnen eller gå direkte til siden for [Tjenester](Tjenester.md) for mer om tjenestene. 
+Følg lenkene under Tjeneste kolonnen for å gå direkte til den tjenesten, eller se alle på siden for [Tjenester](Tjenester.md). 
 
 
-| Tjeneste                                   | Prioritering | Ferdig/Pilot | Sees i sammenheng med       |
-|--------------------------------------------|--------------|--------------|-----------------------------|
-| [Hent Aktører](Tjenester#Hent_Aktorer)     | 3            | Pilot        |                             |
-| [Hent Arealplan](Tjenester#Hent_Arealplan) | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Finn Arealplaner]()                       | 3            | Pilot        |                             |
-| [Finn Arealplaner (adresse)]()             | 1            | Pilot        | Innbyggertjeneste           |
-| [Finn Arealplaner (matrikkelenhet)]()      | 1            | Pilot        | Byggesak                    |
-| [Finn Arealplaner (flate)]()               | 1            | Pilot        | Plansaksbehandling          | 
-| [Finn Dispensasjoner]()                    | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Hent Dokumentfil]()                       | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Hent Gjeldende Plandokumenter]()          | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Hent Kodeliste]()                         | 3            | Pilot        |                             |
-| [Finn Midlertidigforbudmottiltak]()        | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Finn Planbehandlinger]()                  | 3            | Pilot        |                             |
-| [Hent Planomraader]()                      | 3            | Pilot        |                             |
-| [Hent Relaterteplaner]()                   | 3            | Pilot        |                             |
-| [Oppdater Arealplan]()                     | 2            | Pilot        | Plansak                     |
-| [Opprett Arealplan]()                      | 1            | Pilot        | Plansak                     |
-| [Oppdater Dispensasjon]()                  | 2            | Pilot        | Byggesak                    |
-| [Registrer Dispensasjon]()                 | 1            | Pilot        | Byggesak                    |
-| [Registrer Midlertidigforbudmottiltak]()   | 3            | Pilot        |                             |
-| [Registrer Planavgrensning]()              | Se Notat - 1 | Pilot        | Se Notat                    |
-| [Registrer Planbehandling]()               | 3            | Pilot        |                             |
-| [Registrer Planomraade]()                  | 1            | Pilot        | Plansak                     |
-| [Registrer Gjeldendeplandokumenter]()      | 2            | Pilot        | Plansak                     |
+| Tjeneste                                                                               | Prioritering | Ferdig/Pilot | Sees i sammenheng med       |
+|----------------------------------------------------------------------------------------|--------------|--------------|-----------------------------|
+| [Hent Aktører](Tjenester#Hent-aktører)                                                 | 3            | Pilot        |                             |
+| [Hent Arealplan](Tjenester#Hent-arealplan)                                             | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| [Finn Arealplaner](Tjenester#finn-arealplaner)                                         | 3            | Pilot        |                             |
+| [Finn Arealplaner (adresse)](Tjenester#finn-arealplaner-adresse)                       | 1            | Pilot        | Innbyggertjeneste           |
+| [Finn Arealplaner (matrikkelenhet)](Tjenester#finn-arealplaner-matrikkelenhet)         | 1            | Pilot        | Byggesak                    |
+| [Finn Arealplaner (flate)](Tjenester#finn-arealplaner-flate)                           | 1            | Pilot        | Plansaksbehandling          | 
+| [Finn Dispensasjoner](Tjenester#finn-dispensasjoner)                                   | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| [Hent Dokumentfil](Tjenester#hent-dokumentfil)                                         | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| [Hent Gjeldende Plandokumenter](Tjenester#hent-gjeldende-plandokumenter)               | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| [Hent Kodeliste](Tjenester#hent-kodeliste)                                             | 3            | Pilot        |                             |
+| [Finn Midlertidigforbudmottiltak](Tjenester#finn-midlertidigforbudmottiltak)           | 1            | Pilot        | Byggesak, innbyggertjeneste |
+| [Finn Planbehandlinger](Tjenester#finn-planbehandlinger)                               | 3            | Pilot        |                             |
+| [Hent Planomraader](Tjenester#hent-planomraader)                                       | 3            | Pilot        |                             |
+| [Hent Relaterteplaner](Tjenester#hent-relaterteplaner)                                 | 3            | Pilot        |                             |
+| [Oppdater Arealplan](Tjenester#oppdater-arealplan)                                     | 2            | Pilot        | Plansak                     |
+| [Opprett Arealplan](Tjenester#opprett-arealplan)                                       | 1            | Pilot        | Plansak                     |
+| [Oppdater Dispensasjon](Tjenester#oppdater-dispensasjon)                               | 2            | Pilot        | Byggesak                    |
+| [Registrer Dispensasjon](Tjenester#registrer-dispensasjon)                             | 1            | Pilot        | Byggesak                    |
+| [Registrer Midlertidigforbudmottiltak](Tjenester#registrer-midlertidigforbudmottiltak) | 3            | Pilot        |                             |
+| [Registrer Planavgrensning](Tjenester#registrer-planavgrensning)                       | Se Notat - 1 | Pilot        | Se Notat                    |
+| [Registrer Planbehandling](Tjenester#registrer-planbehandling)                         | 3            | Pilot        |                             |
+| [Registrer Planomraade](Tjenester#registrer-planomraade)                               | 1            | Pilot        | Plansak                     |
+| [Registrer Gjeldendeplandokumenter](Tjenester#registrer-gjeldendeplandokumenter)       | 2            | Pilot        | Plansak                     |
 
 #### Notat:
 ##### 1 - Registrer Planavgrensning:

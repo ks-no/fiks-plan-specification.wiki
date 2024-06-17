@@ -32,13 +32,13 @@ Byggesak, innbyggertjeneste
 ## Finn Midlertidigforbudmottiltak
 Byggesak, innbyggertjeneste 
 
-## Finn Planbehandlinger 
+## Finn Planbehandlinger
 
 ## Hent Planomraader
 
 ## Hent Relaterteplaner
 
-## Oppdater Arealplan 
+## Oppdater Arealplan
 Plansak
 
 ## Opprett Arealplan
