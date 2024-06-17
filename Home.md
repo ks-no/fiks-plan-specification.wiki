@@ -21,7 +21,7 @@ Fiks Plan V2 vil når den blir ferdig releaset ha tydelig beskrevet hvilke tjene
 
 ## Teknisk dokumentasjon
 
-### [Meldingstyper og skjema](Meldingstyper) 
+### [Tjenester, meldingstyper og skjema](Meldingstyper) 
 
 ### [Brukstilfeller for Fiks Plan](Brukstilfeller)
 
