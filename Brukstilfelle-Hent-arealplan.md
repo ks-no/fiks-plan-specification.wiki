@@ -1,5 +1,7 @@
 # Brukstilfelle - Hent arealplan
 
+Tjenesten **"Hent Arealplan"** gir mulighet for å hente en arealplan i planregister for gitt **nasjonalarealplanid**.
+
 ### Modell fra GI-Plan
 Dette er en tidlig modell som ble brukt for arbeidet med skjema.
 Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.

@@ -13,14 +13,14 @@ Følg lenkene til mer forklaring om brukstilfeller og brukerhistorier for hver m
 - [Finn dispensasjoner](Brukstilfelle-Finn-dispensasjoner) : `no.ks.fiks.plan.v2.innsyn.dispensasjoner.finn`
 - [Finn planbehandlinger](Brukstilfelle-Finn-planbehandlinger) : `no.ks.fiks.plan.v2.innsyn.planbehandlinger.finn`
 - [Hent arealplan](Brukstilfelle-Hent-arealplan) : `no.ks.fiks.plan.v2.innsyn.arealplan.hent`
-- [Hent gjeldende planbestemmelser](Brukstilfelle-Hent-gjeldende-planbestemmelser) : `no.ks.fiks.plan.v2.innsyn.gjeldendeplanbestemmelser.hent`
+- [Hent gjeldende plandokumenter](Brukstilfelle-Hent-gjeldende-plandokumenter) : `no.ks.fiks.plan.v2.innsyn.gjeldendeplandokumenter.hent`
 - [Hent aktører](Brukstilfelle-Hent-aktører) : `no.ks.fiks.plan.v2.innsyn.aktoerer.hent`
 - [Hent relaterte planer](Brukstilfelle-Hent-relaterte-planer) : `no.ks.fiks.plan.v2.innsyn.relaterteplaner.hent`
 - [Hent kodeliste](Brukstilfelle-Hent-kodeliste) : `no.ks.fiks.plan.v2.innsyn.kodeliste.hent`
 - [Finn plandokumenter](Brukstilfelle-Finn-plandokumenter) : `no.ks.fiks.plan.v2.innsyn.plandokumenter.finn`
-- [Hent planfil](Brukstilfelle-Hent-planfil) :  `no.ks.fiks.plan.v2.innsyn.planfil.hent`
+- [Hent dokumentfil](Brukstilfelle-Hent-planfil) :  `no.ks.fiks.plan.v2.innsyn.dokumentfil.hent`
 - [Hent planområder](Brukstilfelle-Hent-planområder) : `no.ks.fiks.plan.v2.innsyn.planomraader.hent`
-- [Finn midlertidig forbud](Brukstilfelle-Sjekk-midlertidig-forbud) : `no.ks.fiks.plan.v2.innsyn.midlertidigeforbudmottiltak.finn`
+- [Finn midlertidig forbud mot tiltak](Brukstilfelle-finn-midlertidige-forbud-mot-tiltak.md) : `no.ks.fiks.plan.v2.innsyn.midlertidigeforbudmottiltak.finn`
 
 ### Meldingsprotokoller som planregister må støtte mottak av for oppdatering 
 
@@ -44,6 +44,7 @@ Fra eByggesak:
 
 Andre:
 - [Registrer midlertidig forbud mot tiltak](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak) : `no.ks.fiks.plan.v2.oppdatering.midlertidigforbudmottiltak.registrer`
+- [Registrer gjeldende plandokumenter ](Brukstilfelle-Registrer-gjeldende-plandokumenter) : `no.ks.fiks.plan.v2.oppdatering.gjeldendeplandokumenter.registrer`
 
 ## Brukstilfeller og meldingstyper som er tatt bort
 

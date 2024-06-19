@@ -1,5 +1,8 @@
 # Brukstilfelle - Finn planer
 
+Tjenesten **"Finn Arealplaner"** gir mulighet for å søke og finne areaplan(er) i planregister for gitt søkekriterie.
+
+
 ### Modell fra GI-Plan
 Dette er en tidlig modell som ble brukt for arbeidet med skjema.
 Det kan være noen avvik mot klassediagrammene slik de er utledet fra skjema.

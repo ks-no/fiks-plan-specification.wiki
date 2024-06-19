@@ -1,4 +1,4 @@
-# Brukstilfelle - Hent gjeldende planbestemmelser
+# Brukstilfelle - Hent gjeldende plandokumenter
 
 _Under arbeid_
 

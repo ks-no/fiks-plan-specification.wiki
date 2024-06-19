@@ -1,4 +1,4 @@
-# Brukstilfelle - Sjekk midlertidig forbud
+# Brukstilfelle - Finn midlertidig forbud mot tiltak
 
 Se også [Registrer midlertidig forbud mot tiltak](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak)
 
