@@ -36,7 +36,7 @@ Følg lenkene under Tjeneste kolonnen for å gå direkte til den tjenesten, elle
 | [Finn Arealplaner](Tjenester#finn-arealplaner)                                         | 3            | Pilot        |                             |
 | [Finn Arealplaner (adresse)](Tjenester#finn-arealplaner-adresse)                       | 1            | Pilot        | Innbyggertjeneste           |
 | [Finn Arealplaner (matrikkelenhet)](Tjenester#finn-arealplaner-matrikkelenhet)         | 1            | Pilot        | Byggesak                    |
-| [Finn Arealplaner (flate)](Tjenester#finn-arealplaner-flate)                           | 1            | Pilot        | Plansaksbehandling          | 
+| [Finn Arealplaner (flate)](Tjenester#finn-arealplaner-flate)                           | 1            | Pilot        | Plansak                     | 
 | [Finn Dispensasjoner](Tjenester#finn-dispensasjoner)                                   | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Hent Dokumentfil](Tjenester#hent-dokumentfil)                                         | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Hent Gjeldende Plandokumenter](Tjenester#hent-gjeldende-plandokumenter)               | 1            | Pilot        | Byggesak, innbyggertjeneste |
