@@ -13,7 +13,7 @@ Fiks Plan V2 vil når den blir ferdig releaset ha tydelig beskrevet hvilke tjene
 
 ## Tjenester
 
-_Under arbeid. Prioritering og Ferdig/Pilot vil endre seg. Tjenester kan også tas bort_
+_Under arbeid. Prioritering og Ferdig/Pilot vil endre seg. Tjenester kan også flyttes til neste versjon_
 
 Prioritering er en vekting på prioritert implementering/testing fra 1-3 hvor 1 er må, 2 er bør og 3 er uavklart.
 
