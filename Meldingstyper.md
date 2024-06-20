@@ -61,6 +61,14 @@ Vi sjekker om tjenesten/skjema er korrekt utformet. Hva er formål? Det er litt 
 Er denne nødvendig hvis man kan bruke Registrer Planomraade? Vi må gjøre oss erfaringer under pilotering.
 Se [issue 104](https://github.com/ks-no/fiks-plan-specification/issues/104) for videre oppfølging.
 
+### Status for implementering av tjenestene
+
+Leverandørenes status for implementering av tjenestene samt egenerklæring kan man se her:
+#### [Implementeringsstatus som tjener og klient](https://github.com/ks-no/fiks-plan-specification-docs/tree/main/Status/Implementering)
+
+#### [Egenerklæring for tjenestene](https://github.com/ks-no/fiks-plan-specification-docs/tree/main/Status/Egenerkl%C3%A6ring)
+
+
 ## Skjema og meldingstyper som tilhører tjenestene
 
 ### Datatyper som er felles
