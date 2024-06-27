@@ -67,9 +67,12 @@ Eller skal den bare brukes for å "tagge" dokumenter som er gjeldende, altså al
 Hvis det er tilfelle så skal meldingen ikke ta inn dokument objekter, men id-er til dokumentene som skal settes til gjeldende. 
 Dette må vi finne ut av i pilotering. Derfor er prioritet ikke 1 på denne tjenesten.
 
-### Feilhåndtering
+### Feilhåndtering i tjenestene
 
-_TODO beskrive hvordan man skal håndtere feil i tjenestekall_ 
+Ved feil i innhold i innsendt melding eller feil i bruk av tjeneste så skal en ugyldig forespørsel (`no.ks.fiks.plan.v2.feilmelding.ugyldigforespoersel`) melding sendes tilbake til klient som inneholder en feilmelding som tydelig forklarer hva som er feil.
+Feil i innhold kan være manglende påkrevde felter, logisk feil, ikke korrekt id osv. Feil i bruk av tjeneste kan være at man prøver å "registrere gjeldende plandokumenter" i en sak som ikke er klar for dette.
+
+
 
 ### Status for implementering av tjenestene
 
