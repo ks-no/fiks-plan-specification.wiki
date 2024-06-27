@@ -33,7 +33,7 @@ Følg lenkene under Tjeneste kolonnen for å gå direkte til den tjenesten, elle
 |----------------------------------------------------------------------------------------|--------------|--------------|-----------------------------|
 | [Hent Aktører](Tjenester#Hent-aktører)                                                 | 3            | Pilot        |                             |
 | [Hent Arealplan](Tjenester#Hent-arealplan)                                             | 1            | Pilot        | Byggesak, innbyggertjeneste |
-| [Finn Arealplaner](Tjenester#finn-arealplaner)                                         | 3            | Pilot        |                             |
+| [Finn Arealplaner](Tjenester#finn-arealplaner)                                         | 1            | Pilot        | Innbyggertjeneste           |
 | [Finn Arealplaner (adresse)](Tjenester#finn-arealplaner-adresse)                       | 1            | Pilot        | Innbyggertjeneste           |
 | [Finn Arealplaner (matrikkelenhet)](Tjenester#finn-arealplaner-matrikkelenhet)         | 1            | Pilot        | Byggesak                    |
 | [Finn Arealplaner (flate)](Tjenester#finn-arealplaner-flate)                           | 1            | Pilot        | Plansak                     | 
@@ -44,22 +44,32 @@ Følg lenkene under Tjeneste kolonnen for å gå direkte til den tjenesten, elle
 | [Finn Midlertidigforbudmottiltak](Tjenester#finn-midlertidigforbudmottiltak)           | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Finn Planbehandlinger](Tjenester#finn-planbehandlinger)                               | 3            | Pilot        |                             |
 | [Hent Planomraader](Tjenester#hent-planomraader)                                       | 3            | Pilot        |                             |
-| [Hent Relaterteplaner](Tjenester#hent-relaterteplaner)                                 | 3            | Pilot        |                             |
+| [Hent Relaterteplaner](Tjenester#hent-relaterteplaner)                                 | 1            | Pilot        | Byggesak, plansak           |
 | [Oppdater Arealplan](Tjenester#oppdater-arealplan)                                     | 2            | Pilot        | Plansak                     |
 | [Opprett Arealplan](Tjenester#opprett-arealplan)                                       | 1            | Pilot        | Plansak                     |
 | [Oppdater Dispensasjon](Tjenester#oppdater-dispensasjon)                               | 2            | Pilot        | Byggesak                    |
 | [Registrer Dispensasjon](Tjenester#registrer-dispensasjon)                             | 1            | Pilot        | Byggesak                    |
 | [Registrer Midlertidigforbudmottiltak](Tjenester#registrer-midlertidigforbudmottiltak) | 3            | Pilot        |                             |
-| [Registrer Planavgrensning](Tjenester#registrer-planavgrensning)                       | Se Notat - 1 | Pilot        | Se Notat                    |
+| [Registrer Planavgrensning](Tjenester#registrer-planavgrensning)                       | Notat (*1)   | Pilot        | Se Notat                    |
 | [Registrer Planbehandling](Tjenester#registrer-planbehandling)                         | 3            | Pilot        |                             |
 | [Registrer Planomraade](Tjenester#registrer-planomraade)                               | 1            | Pilot        | Plansak                     |
-| [Registrer Gjeldendeplandokumenter](Tjenester#registrer-gjeldendeplandokumenter)       | 2            | Pilot        | Plansak                     |
+| [Registrer Gjeldendeplandokumenter](Tjenester#registrer-gjeldendeplandokumenter)       | 2 (*2)       | Pilot        | Plansak                     |
 
 #### Notat:
-##### 1 - Registrer Planavgrensning:
+##### *1 - Registrer Planavgrensning:
 Vi sjekker om tjenesten/skjema er korrekt utformet. Hva er formål? Det er litt forvirrende bruk av terminologi. 
 Er denne nødvendig hvis man kan bruke Registrer Planomraade? Vi må gjøre oss erfaringer under pilotering.
 Se [issue 104](https://github.com/ks-no/fiks-plan-specification/issues/104) for videre oppfølging.
+
+##### *2 - Registrer gjeldende plandokumenter
+Skal gjeldende plandokumenter ta inn dokumenter slik den er nå?
+Eller skal den bare brukes for å "tagge" dokumenter som er gjeldende, altså alle registrerte dokumenter i planregister. 
+Hvis det er tilfelle så skal meldingen ikke ta inn dokument objekter, men id-er til dokumentene som skal settes til gjeldende. 
+Dette må vi finne ut av i pilotering. Derfor er prioritet ikke 1 på denne tjenesten.
+
+### Feilhåndtering
+
+_TODO beskrive hvordan man skal håndtere feil i tjenestekall_ 
 
 ### Status for implementering av tjenestene
 
