@@ -23,6 +23,8 @@ I kodelisten er **beskrivelse** den utvidede beskrivelsen og blir for lang å se
 
 ### [Forslagsstillertyper](Kodeliste-Forslagsstillertyper)
 
+### [Koordinatsystemer](Kodeliste-Koordinatsystemer)
+
 ### [Lovreferanser](Kodeliste-Lovreferanser)
 
 ### [Planforhold](Kodeliste-PlanforholdTyper)
