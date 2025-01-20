@@ -1,16 +1,26 @@
 # Kodeliste for dokumenttyper
-_Kodelisten er under arbeid_
 
-PR: https://github.com/ks-no/fiks-plan-specification/pull/59
+Vi har bestemt at vi ikke legger ved kodelister som json-filer, men henviser til kildene.
 
-Kodelisten for dokumenttyper er definert i json filen [`no.ks.fiks.plan.v2.kodelister.dokumenttyper.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.dokumenttyper/no.ks.fiks.plan.v2.kodelister.dokumenttyper.json)
-som følger med i nuget-pakken for denne protokollen.
+### Bruk av kodelisten
+I kodeobjektet er det 2 felter, `kodeverdi` og `kodebeskrivelse`.
+I `kodeverdi` skal man bruke **kodeverdi** fra kodelisten, mens i `kodebeskrivelse` må man bruke **navn** fra kodelisten.
 
-#### Kilde
+I kodelisten er **beskrivelse** den utvidede beskrivelsen og blir for lang å sende med i meldinger.
 
-https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--og-byggesak/verktoy/sammenhengende-tjenester---integrasjoner/arkivlett/
+### Json-fil for kodeliste
 
-### Kodeliste med utvidet beskrivelse
+Tidligere fulgte kodelistene med som en json-fil i protokollen.
+Dette har vi gått bort fra da kodelistene blir oppdatert hos Geonorge.no.
+
+Tidligere PR på kodelisten: https://github.com/ks-no/fiks-plan-specification/pull/59
+
+#### Kilder
+
+- https://register.geonorge.no/kodelister/plansak/dokumenttype-plansak
+- https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--og-byggesak/verktoy/sammenhengende-tjenester---integrasjoner/arkivlett/
+
+### Kodeliste forslag fra Fiks Plan
 
 | Kode         | Beskrivelse                      | Utvidet beskrivelse |
 |--------------|----------------------------------|---------------------|

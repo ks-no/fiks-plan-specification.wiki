@@ -1,17 +1,26 @@
 # Kodeliste for lovreferanser
 
-_Kodelisten er under arbeid_
+Vi har bestemt at vi ikke legger ved kodelister som json-filer, men henviser til kildene.
 
-PR: https://github.com/ks-no/fiks-plan-specification/pull/61
-
-Kodelisten for lovreferanser er definert i json filen [`no.ks.fiks.plan.v2.kodelister.lovreferanser.json`](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/kodelister/no.ks.fiks.plan.v2.kodelister.lovreferanser/no.ks.fiks.plan.v2.kodelister.lovreferanser.json)
-som følger med i nuget-pakken for denne protokollen.
-
-#### Kilde
+### Kilder
 
 https://sosi.geonorge.no/standarder/Plan/5.0/#lovreferansetype
+https://register.geonorge.no/sosi-kodelister/plan/planregister/lovreferansetype
 
-### Kodeliste med utvidet beskrivelse
+### Bruk av kodelisten
+I kodeobjektet er det 2 felter, `kodeverdi` og `kodebeskrivelse`.
+I `kodeverdi` skal man bruke **kodeverdi** fra kodelisten, mens i `kodebeskrivelse` må man bruke **navn** fra kodelisten.
+
+I kodelisten er **beskrivelse** den utvidede beskrivelsen og blir for lang å sende med i meldinger.
+
+### Json-fil for kodeliste
+
+Tidligere fulgte kodelistene med som en json-fil i protokollen.
+Dette har vi gått bort fra da kodelistene blir oppdatert hos Geonorge.no.
+
+Tidligere PR på kodelisten: https://github.com/ks-no/fiks-plan-specification/pull/61
+
+#### Kodeliste forslag fra Fiks Plan 
 
 | Kode | Beskrivelse        | Utvidet beskrivelse                      |
 |------|--------------------|------------------------------------------|
@@ -21,4 +30,3 @@ https://sosi.geonorge.no/standarder/Plan/5.0/#lovreferansetype
 | 4    | PBL 1985           | Plan- og bygningsloven av 1985           |
 | 5    | PBL 1985 eller før | Plan- og bygningsloven av 1985 eller før |
 | 6    | PBL 2008           | Plan- og bygningsloven av 2008           |
-
