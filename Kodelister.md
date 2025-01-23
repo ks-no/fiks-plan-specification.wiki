@@ -17,6 +17,8 @@ I kodelisten er **beskrivelse** den utvidede beskrivelsen og blir for lang å se
 
 ### [Dispensasjonstyper](Kodeliste-Dispensasjonstyper)
 
+### [DispensasjonFraLovverk](Kodeliste-DispensasjonFraLovverk)
+
 ### [Dokumenttyper](Kodeliste-Dokumenttyper)
 
 ### [Forbudtyper](Kodeliste-Pbltiltakforbudtyper)
