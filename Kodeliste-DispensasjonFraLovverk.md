@@ -25,13 +25,13 @@ Da kalte vi den for DispensasjonType, men har landet på at navnet bør være Di
 
 ### Kodeliste forslag fra Fiks Plan
 
-| Kode | Beskrivelse                          | Utvidet beskrivelse               |
-|------|--------------------------------------|-----------------------------------|
-| PBL  | Plan- og bygningslov med forskrifter | Samme som kode 101 til 120 i SOSI |
-| TEK  | Byggteknisk forskrift med veiledning |                                   |
-| KOM  | Kommunale vedtekter                  |                                   |
-| PLAN | Arealplaner                          |                                   |
-| VEG  | Vegloven                             | Samme som kode 200 i SOSI         |
-| JORD | Jordlov                              |                                   |
-| ARB  | Arbeidsmiljølov                      |                                   |
-| FORU | Forurensningslov                     |                                   |
+| Kode   | Beskrivelse            | Utvidet beskrivelse               | Kilde                                                                             |
+|--------|------------------------|-----------------------------------|-----------------------------------------------------------------------------------|
+| PBL    | Plan- og bygningsloven | Samme som kode 101 til 120 i SOSI | https://lovdata.no/dokument/NL/lov/2008-06-27-71?q=plan%20og%20bygningslov        |
+| TEK    | Byggteknisk forskrift  |                                   | https://lovdata.no/dokument/SF/forskrift/2017-06-19-840?q=byggteknisk%20forskrift |
+| KOM    | Kommunale vedtekter    |                                   |                                                                                   |
+| PLAN   | Arealplaner            |                                   |                                                                                   |
+| VEGL   | Veglova                | Samme som kode 200 i SOSI         | https://lovdata.no/dokument/NL/lov/1963-06-21-23?q=veglova                        |
+| JL     | Jordlova               |                                   | https://lovdata.no/dokument/NL/lov/1995-05-12-23?q=jordlova                       |
+| AML    | Arbeidsmiljølov        |                                   | https://lovdata.no/dokument/NL/lov/2005-06-17-62?q=arbeidsmilj%C3%B8lov           |
+| FORURL | Forurensningslov       |                                   | https://lovdata.no/dokument/NL/lov/1981-03-13-6?q=forurensningslov                |
