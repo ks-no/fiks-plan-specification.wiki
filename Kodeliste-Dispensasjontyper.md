@@ -1,9 +1,9 @@
-# Kodeliste for dispensasjonstyper
+# Kodeliste for dispensasjontyper
 
 Vi har bestemt at vi ikke legger ved kodelister som json-filer, men henviser til kildene.
 
 I dette tilfellet har vi i Fiks Plan et forslag som ikke vi finner hos Geonorge nå.
-Vårt forslag er et utvalg av dispensasjonstyper.
+Vårt forslag er et utvalg av dispensasjontyper.
 
 Vi jobber med å finne ut hva som skal bli fasit.
 
