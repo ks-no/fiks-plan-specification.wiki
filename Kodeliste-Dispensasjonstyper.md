@@ -25,6 +25,8 @@ Kilden for denne kodelisten ble diskutert og konkludert i [issue #52](https://gi
 
 ### Kodeliste forslag fra Fiks Plan
 
+Denne kodelisten er kun gyldig når man dispenserer fra arealplan.
+
 | Kode | Beskrivelse                                                 | Utvidet beskrivelse |
 |------|-------------------------------------------------------------|---------------------|
 | 111  | Forbud mot tiltak mv. langs sjø og vassdrag                 |                     |
