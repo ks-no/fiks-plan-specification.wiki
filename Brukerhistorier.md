@@ -43,7 +43,7 @@ Se brukstilfellene:
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Registrer dispensasjon fra plan"](Brukstilfelle-Registrer-dispensasjon-fra-plan.md)
+- ["Registrer dispensasjon fra plan"](Brukstilfelle-Registrer-dispensasjon-fra-plan)
 
 
 ---
@@ -63,8 +63,8 @@ Se brukstilfellene:
 Se alle registrerPlanbehandling 
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -82,8 +82,8 @@ Se brukstilfellene:
 Se alle registrerPlanbehandling 
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -102,8 +102,8 @@ Se brukstilfellene:
 Mulighet for begge deler er lagt inn.
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -120,7 +120,7 @@ Se brukstilfellene:
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Registrer dispensasjon fra plan"](Brukstilfelle-Registrer-dispensasjon-fra-plan.md)
+- ["Registrer dispensasjon fra plan"](Brukstilfelle-Registrer-dispensasjon-fra-plan)
 
 ---
 
@@ -137,8 +137,8 @@ Se brukstilfellene:
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -152,8 +152,8 @@ _Ikke funnet i dokumentet "202101 Oversikt over brukerhistorier" og mangler derm
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -168,8 +168,8 @@ _Ikke funnet i dokumentet "202101 Oversikt over brukerhistorier" og mangler derm
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -202,8 +202,8 @@ MFT og MBA må knyttes tettere til gjeldende plan og vises for plankonsulent som
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Sjekk midlertidig forbud"](Brukstilfelle-Sjekk-midlertidig-forbud.md)
-- ["Registrer midlertidig forbud mot tiltak"](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak.md)
+- ["Sjekk midlertidig forbud"](Brukstilfelle-Sjekk-midlertidig-forbud)
+- ["Registrer midlertidig forbud mot tiltak"](Brukstilfelle-Registrer-midlertidig-forbud-mot-tiltak)
 
 ---
 
@@ -221,8 +221,8 @@ Se brukstilfellene:
 Forutsetter at vedleggene refereres i alle relevante kall i oppdatering slik som feks besluttet offentlig ettersyn
 
 Se brukstilfellene:
-- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn.md)
-- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte.md)
+- ["Besluttet offentlig ettersyn"](Brukstilfelle-Besluttet-offentlig-ettersyn)
+- ["Bestilling av oppstartsmøte"](Brukstilfelle-Bestilling-av-oppstartsmøte)
 
 ---
 
@@ -284,8 +284,8 @@ _Ikke noen referanser i dokumentet "202101 Oversikt over brukerhistorier"_
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Finn planer for adresse"](Brukstilfelle-Finn-planer-for-adresse.md)
-- ["Finn planer for matrikkelenhet"](Brukstilfelle-Finn-planer-for-matrikkelenhet.md)
+- ["Finn planer for adresse"](Brukstilfelle-Finn-planer-for-adresse)
+- ["Finn planer for matrikkelenhet"](Brukstilfelle-Finn-planer-for-matrikkelenhet)
 
 ---
 
@@ -301,5 +301,5 @@ Se brukstilfellene:
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Finn planer for adresse"](Brukstilfelle-Finn-planer-for-adresse.md)
-- ["Finn planer for matrikkelenhet"](Brukstilfelle-Finn-planer-for-matrikkelenhet.md)
+- ["Finn planer for adresse"](Brukstilfelle-Finn-planer-for-adresse)
+- ["Finn planer for matrikkelenhet"](Brukstilfelle-Finn-planer-for-matrikkelenhet)
