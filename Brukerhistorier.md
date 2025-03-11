@@ -27,7 +27,7 @@ Jeg får enkelt opprettet unik nasjonal arealplan-ID i planregisteret - på en m
 **Referanse integrasjon**
 
 Se brukstilfellene:
-- ["Tildele planident"](Brukstilfelle-Tildele-planident.md)
+- ["Tildele planident"](Brukstilfelle-Tildele-planident)
 
 ---
 

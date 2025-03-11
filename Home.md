@@ -10,6 +10,11 @@ Grensesnittet er sentralt i forhold til å støtte opp under kravene i den nasjo
 
 Grensesnittet er under testing/utvikling og skal etter planen støtte brukerbehov hos en rekke ulike aktører/roller, eksempelvis høringsinstans/høringspart i pågående planprosesser, ulike innsynsbrukere (ansvarlig søker, eiendomsmegler, hjemmelshaver og søker uten ansvarsrett), innsynstilrettelegger, plankonsulent, politiker, saksbehandler i kommunene og SSB og sikkerhetsbehov (IKT-ansvarlig).
 
+#### Les mer om:
+- [eByggeSak](https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--og-byggesak/veiledningsmateriell-for-ebyggesak/)
+- [NPS (nasjonal produkspesifikasjon plan- og byggesak)](https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--og-byggesak/verktoy/ny-versjon-av-nasjonal-produktspesifikasjon-plan--og-byggesak-klar-for-pilotering/)
+- [KS - Verktøykasse plan- og byggesak](https://www.ks.no/fagomrader/digitalisering/felleslosninger/verktoykasse-plan--og-byggesak/)
+
 ### Status Fiks Plan V2
 Fiks Plan V2 er i piloteringsfase. Det vil si at vi har releaset tjenestene/meldingstypene som kandidater til ferdig versjon.
 I piloteringsfasen vil det kunne komme oppdateringer på tjenestene.

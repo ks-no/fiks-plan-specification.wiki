@@ -1,7 +1,6 @@
-# Tjenester og meldingstyper - V2
+# Meldingstyper og tjenester - V2
 
 Protokollen har flere meldingstyper, gjerne omtalt som tjenester, noen med tilhørende skjema som følger med i denne protokollen og andre uten skjema da de ikke har payload.
-
 
 Meldingstypene i protokollen og hvordan de henger sammen er definert i json-filen [meldingstyper.json](https://github.com/ks-no/fiks-plan-specification/blob/main/Schema/V2/meldingstyper/meldingstyper.json)
 
