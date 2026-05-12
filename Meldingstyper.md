@@ -33,9 +33,9 @@ Følg lenkene under Tjeneste kolonnen for å gå direkte til den tjenesten, elle
 | [Hent Aktører](Tjenester#Hent-aktører)                                                 | 3            | Pilot        |                             |
 | [Hent Arealplan](Tjenester#Hent-arealplan)                                             | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Finn Arealplaner](Tjenester#finn-arealplaner)                                         | 1            | Pilot        | Innbyggertjeneste           |
-| [Finn Arealplaner For Adresse)](Tjenester#finn-arealplaner-for-adresse)                       | 1            | Pilot        | Innbyggertjeneste           |
-| [Finn Arealplaner For Matrikkelenhet)](Tjenester#finn-arealplaner-for-matrikkelenhet)         | 1            | Pilot        | Byggesak                    |
-| [Finn Arealplaner For Flate)](Tjenester#finn-arealplaner-for-flate)                           | 3            | Pilot        | Plansak                     | 
+| [Finn Arealplaner For Adresse](Tjenester#finn-arealplaner-for-adresse)                       | 1            | Pilot        | Innbyggertjeneste           |
+| [Finn Arealplaner For Matrikkelenhet](Tjenester#finn-arealplaner-for-matrikkelenhet)         | 1            | Pilot        | Byggesak                    |
+| [Finn Arealplaner For Flate](Tjenester#finn-arealplaner-for-flate)                           | 3            | Pilot        | Plansak                     | 
 | [Finn Dispensasjoner](Tjenester#finn-dispensasjoner)                                   | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Hent Dokumentfil](Tjenester#hent-dokumentfil)                                         | 1            | Pilot        | Byggesak, innbyggertjeneste |
 | [Hent Gjeldende Plandokumenter](Tjenester#hent-gjeldende-plandokumenter)               | 1            | Pilot        | Byggesak, innbyggertjeneste |
